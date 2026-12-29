@@ -1,0 +1,3013 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#132a4f">
+<title>한-베트남 과학 국제협력수업 제안 키트 · 김형진</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bg: #f3f6f9;
+    --surface: #ffffff;
+    --surface-soft: #f8fafc;
+    --ink: #12223a;
+    --ink-soft: #3d4f66;
+    --muted: #637388;
+    --line: #dfe7ef;
+    --line-strong: #c9d5e2;
+    --navy: #132a4f;
+    --navy-2: #1c3f73;
+    --navy-soft: #eaf0f8;
+    --teal: #0f766e;
+    --teal-2: #0d9488;
+    --teal-soft: #e6f4f1;
+    --teal-line: #bfe3dc;
+    --amber: #7a5300;
+    --amber-bg: #fff8e6;
+    --amber-line: #f1d08a;
+    --danger: #9f1c1c;
+    --danger-bg: #fff1f1;
+    --danger-line: #f2b8b8;
+    --radius: 18px;
+    --radius-sm: 12px;
+    --shadow: 0 1px 2px rgba(16, 36, 66, .04), 0 10px 28px rgba(16, 36, 66, .06);
+    --font: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard Variable", Pretendard, "Noto Sans KR", "Malgun Gothic", "Segoe UI", Roboto, "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji", sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font);
+    font-size: 16px;
+    line-height: 1.65;
+    letter-spacing: -0.01em;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection { background: rgba(13, 148, 136, .22); }
+  a { color: var(--navy-2); }
+  code {
+    font-family: var(--mono);
+    font-size: .86em;
+    background: #eef2f7;
+    border: 1px solid #dce4ee;
+    padding: 1px 6px;
+    border-radius: 6px;
+    color: #1d3557;
+    word-break: break-word;
+  }
+  .print-only { display: none; }
+
+  .wrap { width: 100%; max-width: 1040px; margin: 0 auto; padding: 0 18px; }
+  .ico { width: 15px; height: 15px; flex: 0 0 auto; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative;
+    padding: 42px 0 28px;
+    overflow: hidden;
+    background:
+      radial-gradient(760px 300px at 92% -20%, rgba(13, 148, 136, .17), transparent 62%),
+      radial-gradient(700px 320px at 0% 0%, rgba(19, 42, 79, .10), transparent 60%),
+      linear-gradient(180deg, #ffffff 0%, #f3f6f9 100%);
+  }
+  .hero::before {
+    content: "";
+    position: absolute; left: 0; right: 0; top: 0; height: 5px;
+    background: linear-gradient(90deg, #132a4f 0%, #1c3f73 48%, #0d9488 100%);
+  }
+  .eyebrow {
+    display: flex; align-items: center; gap: 8px;
+    margin: 0 0 10px;
+    font-size: .72rem; font-weight: 800; letter-spacing: .14em;
+    color: var(--teal); text-transform: uppercase;
+  }
+  .eyebrow-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 0 4px rgba(13, 148, 136, .16); flex: 0 0 auto; }
+  .hero-title {
+    margin: 0;
+    font-size: clamp(1.7rem, 5.2vw, 2.7rem);
+    font-weight: 800; line-height: 1.24; letter-spacing: -0.035em;
+    color: var(--navy);
+  }
+  .hero-sub { margin: 10px 0 0; font-size: .95rem; color: var(--ink-soft); font-weight: 600; }
+  .badges { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; padding: 0; }
+  .badge {
+    display: inline-flex; align-items: center;
+    padding: 7px 13px; border-radius: 999px;
+    font-size: .82rem; font-weight: 700; letter-spacing: -0.01em;
+  }
+  .badge-navy { background: #e7eef8; color: #16325c; border: 1px solid #c6d7ec; }
+  .badge-teal { background: #e2f3ef; color: #0c645c; border: 1px solid #b7dfd8; }
+  .hero-hint { margin: 16px 0 0; font-size: .86rem; color: var(--muted); line-height: 1.6; }
+  .hero-hint strong { color: var(--navy); }
+
+  /* ---------- Sticky nav ---------- */
+  .nav {
+    position: sticky; top: 0; z-index: 50;
+    background: rgba(255, 255, 255, .92);
+    -webkit-backdrop-filter: saturate(180%) blur(14px);
+    backdrop-filter: saturate(180%) blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav-inner {
+    display: flex; gap: 8px;
+    max-width: 1040px; margin: 0 auto; padding: 10px 18px;
+    overflow-x: auto; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .nav-inner::-webkit-scrollbar { display: none; }
+  .chip {
+    flex: 0 0 auto; white-space: nowrap;
+    padding: 8px 14px; border-radius: 999px;
+    font-size: .88rem; font-weight: 700; line-height: 1.4;
+    color: var(--ink-soft); text-decoration: none;
+    background: var(--surface); border: 1px solid var(--line);
+    transition: background .15s ease, color .15s ease, border-color .15s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .chip:hover { border-color: #9fb4cd; color: var(--navy); }
+  .chip.active { background: var(--navy); color: #ffffff; border-color: var(--navy); }
+  .chip:focus-visible { outline: 3px solid rgba(13, 148, 136, .4); outline-offset: 2px; }
+
+  /* ---------- Main & sections ---------- */
+  .main { padding-top: 10px; padding-bottom: 46px; }
+  .section { scroll-margin-top: 76px; margin-top: 38px; }
+  .section:first-child { margin-top: 10px; }
+  .sec-head { margin-bottom: 14px; }
+  .sec-num {
+    display: inline-block;
+    font-family: var(--mono); font-size: .72rem; font-weight: 700; letter-spacing: .08em;
+    color: var(--teal); background: var(--teal-soft); border: 1px solid var(--teal-line);
+    padding: 5px 9px; border-radius: 8px; line-height: 1; vertical-align: middle;
+  }
+  .sec-title {
+    display: inline; margin: 0 0 0 8px;
+    font-size: 1.42rem; font-weight: 800; letter-spacing: -0.025em;
+    color: var(--navy); line-height: 1.3; vertical-align: middle;
+  }
+  .sec-desc { margin: 8px 0 0; color: var(--muted); font-size: .92rem; line-height: 1.6; }
+  .tag-soft {
+    display: inline-block;
+    font-size: .72rem; font-weight: 800; letter-spacing: .02em;
+    color: var(--navy); background: var(--navy-soft); border: 1px solid #c9d9ee;
+    padding: 3px 8px; border-radius: 7px; vertical-align: middle;
+  }
+  .tag-soft.teal-soft { color: #0c645c; background: var(--teal-soft); border-color: var(--teal-line); }
+  .tag-soft.amber-soft { color: #7a5300; background: var(--amber-bg); border-color: var(--amber-line); }
+
+  .card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 20px; box-shadow: var(--shadow);
+  }
+  .card + .card { margin-top: 14px; }
+  .sub-h {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    margin: 24px 0 10px;
+    font-size: .98rem; font-weight: 800; color: var(--navy); letter-spacing: -0.02em;
+  }
+  .sub-h::before { content: ""; width: 4px; height: 15px; border-radius: 2px; background: var(--teal); flex: 0 0 auto; }
+  .field-label { font-size: .76rem; font-weight: 800; letter-spacing: .04em; color: var(--muted); }
+  .hint { margin: 6px 0 0; font-size: .86rem; color: var(--muted); line-height: 1.6; }
+  .small-note { margin: 12px 0 0; font-size: .8rem; color: var(--muted); line-height: 1.55; }
+
+  /* ---------- Notes ---------- */
+  .note {
+    display: flex; gap: 10px; align-items: flex-start;
+    margin: 0 0 14px; padding: 12px 14px;
+    border-radius: 12px; font-size: .89rem; line-height: 1.6; font-weight: 600;
+  }
+  .note p { margin: 0; }
+  .note.warn { background: var(--amber-bg); border: 1px solid var(--amber-line); color: var(--amber); }
+  .note-ico {
+    flex: 0 0 auto; width: 20px; height: 20px; border-radius: 50%;
+    display: inline-flex; align-items: center; justify-content: center;
+    background: #e0a521; color: #fff; font-size: .78rem; font-weight: 800; line-height: 1; margin-top: 2px;
+  }
+  .note-line {
+    margin: 12px 0 0; padding: 10px 12px; border-radius: 10px;
+    background: var(--amber-bg); border: 1px solid var(--amber-line);
+    color: var(--amber); font-size: .88rem; font-weight: 600;
+  }
+
+  /* ---------- Copy buttons & action links ---------- */
+  .copy-btn, .action-btn {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 8px 12px; border-radius: 10px;
+    border: 1px solid var(--line-strong); background: #ffffff;
+    color: var(--navy); font-family: inherit; font-size: .84rem; font-weight: 700; line-height: 1.3;
+    text-decoration: none;
+    cursor: pointer; -webkit-tap-highlight-color: transparent;
+    transition: background .15s ease, border-color .15s ease, color .15s ease, transform .05s ease;
+  }
+  .copy-btn:hover, .action-btn:hover { background: var(--navy-soft); border-color: var(--navy-2); }
+  .copy-btn:active, .action-btn:active { transform: translateY(1px); }
+  .copy-btn:focus-visible, .action-btn:focus-visible { outline: 3px solid rgba(13, 148, 136, .4); outline-offset: 2px; }
+  .copy-btn.primary, .action-btn.primary { background: var(--navy); border-color: var(--navy); color: #ffffff; }
+  .copy-btn.primary:hover, .action-btn.primary:hover { background: var(--navy-2); border-color: var(--navy-2); }
+  .action-btn.teal { background: var(--teal-soft); border-color: var(--teal-line); color: #0c645c; }
+  .action-btn.teal:hover { background: #d5ede7; border-color: var(--teal); }
+  .copy-btn.copied { background: var(--teal); border-color: var(--teal); color: #ffffff; }
+  .btn-row { display: flex; gap: 6px; flex-wrap: wrap; }
+
+  /* ---------- Drafts / tabs ---------- */
+  .drafts-card { padding: 14px 16px 20px; }
+  .tabs {
+    display: flex; gap: 8px;
+    overflow-x: auto; -webkit-overflow-scrolling: touch;
+    padding: 2px 2px 12px; margin: 0 -2px;
+    scrollbar-width: none;
+  }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab {
+    flex: 0 0 auto;
+    display: inline-flex; align-items: center; gap: 7px;
+    padding: 9px 14px; border-radius: 12px;
+    border: 1px solid var(--line); background: var(--surface);
+    color: var(--ink-soft); font-family: inherit; font-size: .88rem; font-weight: 700; line-height: 1.3;
+    cursor: pointer; -webkit-tap-highlight-color: transparent;
+    transition: background .15s ease, color .15s ease, border-color .15s ease, box-shadow .15s ease;
+  }
+  .tab:hover { border-color: #9fb4cd; color: var(--navy); }
+  .tab:focus-visible { outline: 3px solid rgba(13, 148, 136, .38); outline-offset: 2px; }
+  .tab[aria-selected="true"] {
+    background: var(--navy); border-color: var(--navy); color: #ffffff;
+    box-shadow: 0 8px 18px rgba(19, 42, 79, .22);
+  }
+  .tab-flag {
+    font-size: .66rem; font-weight: 800; letter-spacing: .06em;
+    padding: 3px 6px; border-radius: 6px;
+    background: var(--teal-soft); color: var(--teal);
+  }
+  .tab[aria-selected="true"] .tab-flag { background: rgba(255, 255, 255, .16); color: #bdeee6; }
+  .tab-lang { font-size: .72rem; font-weight: 700; opacity: .68; }
+
+  .draft-panel { display: none; }
+  .draft-panel.active { display: block; animation: panelIn .22s ease; }
+  @keyframes panelIn { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+  .draft-head { padding: 4px 2px 2px; }
+  .draft-kicker { font-size: .72rem; font-weight: 800; letter-spacing: .08em; color: var(--teal); text-transform: uppercase; }
+  .draft-title { margin: 4px 0 0; font-size: 1.12rem; font-weight: 800; color: var(--navy); letter-spacing: -0.025em; line-height: 1.35; }
+  .draft-purpose { margin: 6px 0 0; font-size: .88rem; color: var(--muted); line-height: 1.55; }
+  .draft-purpose strong { color: var(--ink-soft); }
+
+  .field { margin-top: 14px; }
+  .field-top {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 8px; flex-wrap: wrap; margin-bottom: 7px;
+  }
+  .recipient {
+    padding: 10px 13px; border-radius: 10px;
+    border: 1.5px dashed #d9b25e; background: #fffaf0;
+    color: #7a5300; font-weight: 700; font-size: .93rem; line-height: 1.5;
+    overflow-wrap: anywhere;
+  }
+  .subject-box {
+    padding: 11px 13px; border-radius: 10px;
+    background: var(--surface-soft); border: 1px solid var(--line);
+    font-weight: 700; font-size: .95rem; line-height: 1.5; color: var(--ink);
+  }
+  .mail-body {
+    padding: 16px; border-radius: 12px;
+    background: #fbfcfe; border: 1px solid var(--line);
+    font-size: .93rem; line-height: 1.72; color: #20324a;
+    white-space: pre-wrap; overflow-wrap: anywhere; word-break: keep-all;
+    -webkit-user-select: text; user-select: text;
+  }
+
+  .ksummary {
+    margin-top: 16px; padding: 15px 16px;
+    border-radius: 14px; background: var(--teal-soft); border: 1px solid var(--teal-line);
+  }
+  .ksummary-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; color: #0b4f48; }
+  .ksummary-head strong { font-size: .95rem; letter-spacing: -0.02em; }
+  .ksummary ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+  .ksummary li { font-size: .87rem; line-height: 1.6; color: #17494a; padding-left: 12px; position: relative; overflow-wrap: anywhere; }
+  .ksummary li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 5px; height: 5px; border-radius: 50%; background: var(--teal); }
+  .ksummary li strong { color: #0b4f48; font-weight: 800; }
+
+  /* ---------- Platform section ---------- */
+  .format-banner {
+    display: flex; gap: 12px; align-items: flex-start;
+    padding: 16px; border-radius: 14px;
+    background: linear-gradient(135deg, #e9f5f2, #f2f8f9);
+    border: 1px solid var(--teal-line);
+  }
+  .format-tag {
+    flex: 0 0 auto; font-size: .74rem; font-weight: 800; letter-spacing: .04em;
+    color: #ffffff; background: var(--teal); padding: 5px 9px; border-radius: 8px; margin-top: 2px;
+  }
+  .format-body strong { display: block; font-size: 1.05rem; color: #0b4f48; letter-spacing: -0.02em; }
+  .format-body p { margin: 4px 0 0; font-size: .9rem; color: #28595a; line-height: 1.6; }
+
+  .link-box {
+    display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap;
+    margin-top: 14px; padding: 15px 16px; border-radius: 14px;
+    background: var(--navy-soft); border: 1px solid #cddcee;
+  }
+  .url-link {
+    font-size: 1.02rem; font-weight: 800; color: var(--navy); text-decoration: none;
+    border-bottom: 2px solid rgba(19, 42, 79, .25);
+    word-break: break-all; overflow-wrap: anywhere;
+  }
+  .url-link:hover { border-bottom-color: var(--teal); color: var(--teal); }
+
+  .metrics { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 16px; }
+  .metric {
+    position: relative; overflow: hidden;
+    padding: 14px 14px 12px 18px; border-radius: 14px;
+    border: 1px solid var(--line); background: #ffffff;
+  }
+  .metric::before {
+    content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 4px;
+    background: linear-gradient(180deg, var(--navy-2), var(--teal));
+  }
+  .metric-val { display: block; font-size: 1.38rem; font-weight: 800; color: var(--navy); letter-spacing: -0.03em; line-height: 1.25; }
+  .metric-lab { display: block; margin-top: 2px; font-size: .8rem; color: var(--muted); font-weight: 600; }
+
+  .flow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 6px; }
+  .flow-step {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 7px 12px; border-radius: 999px;
+    background: #ffffff; border: 1px solid var(--teal-line);
+    color: #0d4f49; font-size: .84rem; font-weight: 700; white-space: nowrap;
+  }
+  .flow-step b { color: var(--teal); font-weight: 800; }
+  .flow-arrow { color: #8db8b2; font-weight: 800; font-size: .9rem; }
+
+  .caps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 8px; }
+  .cap {
+    display: flex; align-items: flex-start; gap: 10px;
+    padding: 9px 12px; border-radius: 12px;
+    background: var(--surface-soft); border: 1px solid var(--line);
+    font-size: .9rem; font-weight: 600; color: var(--ink-soft); line-height: 1.5;
+  }
+  .cap-ico {
+    flex: 0 0 auto; width: 20px; height: 20px; border-radius: 50%;
+    background: var(--teal); color: #ffffff; font-size: 12px; font-weight: 800;
+    display: inline-flex; align-items: center; justify-content: center; line-height: 1; margin-top: 2px;
+  }
+
+  /* ---------- Cases ---------- */
+  .case-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  .case-card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 16px; padding: 16px 16px 15px; box-shadow: var(--shadow);
+    display: flex; flex-direction: column;
+  }
+  .case-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .case-team {
+    display: inline-block; padding: 3px 9px; border-radius: 999px;
+    font-size: .76rem; font-weight: 800; letter-spacing: .01em;
+    color: var(--navy); background: var(--navy-soft); border: 1px solid #c9d9ee;
+    overflow-wrap: anywhere;
+  }
+  .case-progress { font-family: var(--mono); font-size: .82rem; font-weight: 700; color: var(--teal); }
+  .case-title { margin: 10px 0 0; font-size: 1.02rem; font-weight: 800; color: var(--navy); letter-spacing: -0.025em; line-height: 1.4; }
+  .case-desc { margin: 6px 0 12px; font-size: .87rem; line-height: 1.62; color: var(--ink-soft); flex: 1 1 auto; }
+  .case-desc em { font-style: italic; }
+  .bar { height: 6px; border-radius: 999px; background: #e6edf4; overflow: hidden; }
+  .bar span { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #1c3f73, #0d9488); }
+
+  .alert {
+    margin-top: 16px; padding: 15px 16px;
+    border-radius: 14px; background: var(--danger-bg); border: 1.5px solid var(--danger-line);
+  }
+  .alert-head { margin-bottom: 6px; }
+  .alert-badge {
+    display: inline-block; padding: 4px 9px; border-radius: 7px;
+    background: var(--danger); color: #ffffff;
+    font-size: .74rem; font-weight: 800; letter-spacing: .02em;
+  }
+  .alert p { margin: 0; font-size: .9rem; line-height: 1.65; color: #6b1616; }
+  .alert code { background: #fde8e8; border-color: #f0c4c4; color: #7d1616; }
+
+  /* ---------- Competition ---------- */
+  .video-row {
+    display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+    padding: 14px 16px; border-radius: 14px;
+    background: var(--surface-soft); border: 1px solid var(--line);
+  }
+  .video-play {
+    flex: 0 0 auto; width: 42px; height: 42px; border-radius: 50%;
+    background: var(--navy); color: #ffffff;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: 15px; line-height: 1; padding-left: 2px;
+  }
+  .video-info { flex: 1 1 220px; min-width: 0; }
+  .video-link { display: inline-block; margin-top: 2px; font-size: 1rem; font-weight: 800; color: var(--navy); text-decoration: underline; text-decoration-color: rgba(19, 42, 79, .3); text-underline-offset: 3px; }
+  .video-link:hover { color: var(--teal); }
+  .mono-url { font-family: var(--mono); font-size: .82rem; word-break: break-all; }
+
+  .kv { margin: 0; display: grid; gap: 8px; }
+  .kv-row {
+    display: grid; grid-template-columns: 52px 1fr; gap: 10px; align-items: start;
+    padding: 10px 12px; border-radius: 12px;
+    background: var(--surface-soft); border: 1px solid var(--line);
+  }
+  .kv dt { font-weight: 800; color: var(--navy); font-size: .88rem; line-height: 1.6; }
+  .kv dd { margin: 0; font-size: .93rem; color: var(--ink-soft); line-height: 1.6; }
+
+  /* ---------- Profile ---------- */
+  .grid-3 { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  .card-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }
+  .card-title { margin: 0; font-size: 1rem; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; }
+  .bio {
+    padding: 15px 16px; border-radius: 12px;
+    background: var(--surface-soft); border: 1px solid var(--line);
+    white-space: pre-wrap; overflow-wrap: anywhere; word-break: keep-all;
+    font-size: .88rem; line-height: 1.68; color: #223349;
+    -webkit-user-select: text; user-select: text;
+  }
+
+  /* ---------- Schools (Rich Cards with Visual + Map + Details) ---------- */
+  .school-group { margin-top: 26px; }
+  .school-group:first-of-type { margin-top: 6px; }
+  .group-title {
+    display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+    margin: 0 0 12px; font-size: 1.05rem; font-weight: 800; color: var(--navy); letter-spacing: -0.02em;
+  }
+  .group-index {
+    flex: 0 0 auto; width: 26px; height: 26px; border-radius: 8px;
+    background: var(--navy); color: #ffffff;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-size: .78rem; font-weight: 800; letter-spacing: 0;
+  }
+  .school-list { display: grid; grid-template-columns: 1fr; gap: 16px; }
+  .school-card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 16px; overflow: hidden; box-shadow: var(--shadow);
+    display: flex; flex-direction: column;
+  }
+  .school-visual {
+    position: relative;
+    height: 118px;
+    padding: 14px 16px;
+    display: flex; flex-direction: column; justify-content: space-between;
+    color: #ffffff;
+    overflow: hidden;
+  }
+  .school-visual.theme-heritage {
+    background: linear-gradient(135deg, #1b365d 0%, #2a528a 58%, #0f766e 100%);
+  }
+  .school-visual.theme-stem {
+    background: linear-gradient(135deg, #102a4c 0%, #17496d 55%, #0d9488 100%);
+  }
+  .school-visual.theme-coast {
+    background: linear-gradient(135deg, #0d4f6c 0%, #0f766e 60%, #14b8a6 100%);
+  }
+  .school-visual.theme-office {
+    background: linear-gradient(135deg, #1e293b 0%, #132a4f 60%, #1c4e80 100%);
+  }
+  .school-visual svg.bg-art {
+    position: absolute; right: -8px; bottom: -8px;
+    width: 155px; height: 110px; opacity: .20; pointer-events: none;
+  }
+  .school-visual-top {
+    position: relative; z-index: 1;
+    display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+  }
+  .school-region {
+    font-size: .72rem; font-weight: 800; letter-spacing: .04em;
+    padding: 3px 9px; border-radius: 999px;
+    background: rgba(255, 255, 255, .18); backdrop-filter: blur(4px);
+    border: 1px solid rgba(255, 255, 255, .28);
+  }
+  .photo-pill {
+    position: relative; z-index: 1;
+    display: inline-flex; align-items: center; gap: 5px;
+    padding: 4px 10px; border-radius: 999px;
+    background: rgba(255, 255, 255, .92); color: var(--navy);
+    font-size: .74rem; font-weight: 800; text-decoration: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .14);
+    transition: transform .1s ease, background .15s ease;
+  }
+  .photo-pill:hover { background: #ffffff; transform: translateY(-1px); color: var(--teal); }
+  .school-visual-title { position: relative; z-index: 1; }
+  .school-name { margin: 0; font-size: 1.04rem; font-weight: 800; color: #ffffff; letter-spacing: -0.02em; line-height: 1.32; text-shadow: 0 1px 2px rgba(0,0,0,.18); }
+  .school-subname { margin: 2px 0 0; font-size: .78rem; color: rgba(255,255,255,.86); font-weight: 600; }
+
+  .school-body { padding: 15px 16px 16px; display: flex; flex-direction: column; flex: 1 1 auto; }
+  .school-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 10px; }
+  .school-tag {
+    font-size: .72rem; font-weight: 800; padding: 3px 8px; border-radius: 7px;
+    background: var(--navy-soft); color: var(--navy); border: 1px solid #d0deef;
+  }
+  .school-tag.accent { background: var(--teal-soft); color: #0c645c; border-color: var(--teal-line); }
+  .school-desc { margin: 0; font-size: .88rem; line-height: 1.62; color: var(--ink-soft); }
+
+  .school-details {
+    margin: 12px 0 0; padding: 10px 12px; border-radius: 12px;
+    background: var(--surface-soft); border: 1px solid var(--line);
+    display: grid; gap: 7px; flex: 1 1 auto;
+  }
+  .school-detail-row { font-size: .84rem; line-height: 1.56; color: var(--ink-soft); }
+  .school-detail-row strong { color: var(--navy); font-weight: 800; margin-right: 4px; }
+
+  .map-box {
+    margin-top: 12px; border-radius: 12px; overflow: hidden;
+    border: 1px solid var(--line); background: #eaf0f6;
+  }
+  .map-frame {
+    display: block; width: 100%; height: 185px; border: 0;
+  }
+  .map-bar {
+    display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap;
+    padding: 8px 11px; background: #ffffff; border-top: 1px solid var(--line);
+  }
+  .map-addr { font-size: .78rem; color: var(--muted); font-weight: 600; flex: 1 1 160px; line-height: 1.4; }
+  .map-links { display: flex; gap: 6px; flex-wrap: wrap; }
+  .mini-link {
+    display: inline-flex; align-items: center; gap: 4px;
+    padding: 5px 9px; border-radius: 8px;
+    font-size: .75rem; font-weight: 800; text-decoration: none;
+    background: var(--navy-soft); color: var(--navy); border: 1px solid #c9d9ee;
+  }
+  .mini-link:hover { background: var(--navy); color: #ffffff; border-color: var(--navy); }
+  .mini-link.teal { background: var(--teal-soft); color: #0c645c; border-color: var(--teal-line); }
+  .mini-link.teal:hover { background: var(--teal); color: #ffffff; border-color: var(--teal); }
+
+  .tip-card {
+    margin-top: 22px;
+  }
+  .disclaimer { margin: 14px 0 0; font-size: .83rem; color: var(--muted); line-height: 1.6; }
+
+  /* ---------- Checklist ---------- */
+  .check-progress { display: flex; align-items: center; gap: 10px; margin-bottom: 4px; }
+  .check-bar { flex: 1 1 auto; height: 8px; border-radius: 999px; background: #e6edf4; overflow: hidden; }
+  .check-bar span { display: block; height: 100%; width: 0%; border-radius: 999px; background: linear-gradient(90deg, #1c3f73, #0d9488); transition: width .25s ease; }
+  .check-count { flex: 0 0 auto; font-size: .82rem; font-weight: 800; color: var(--teal); white-space: nowrap; }
+  .reset-btn {
+    flex: 0 0 auto; border: 0; background: transparent; color: var(--muted);
+    font-family: inherit; font-size: .78rem; font-weight: 700;
+    text-decoration: underline; text-underline-offset: 3px; cursor: pointer; padding: 6px 4px;
+  }
+  .checklist { list-style: none; margin: 6px 0 0; padding: 0; }
+  .checklist li + li { border-top: 1px solid var(--line); }
+  .check-item { display: flex; align-items: flex-start; gap: 12px; padding: 14px 4px; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .check-item input[type="checkbox"] { flex: 0 0 auto; width: 21px; height: 21px; margin: 2px 0 0; accent-color: var(--teal); cursor: pointer; }
+  .check-text { font-size: .93rem; line-height: 1.6; color: var(--ink); font-weight: 500; }
+  .check-item.done .check-text { color: var(--muted); text-decoration: line-through; text-decoration-thickness: 1px; }
+  .check-item.done .check-text code { opacity: .72; }
+
+  /* ---------- Footer & toast ---------- */
+  .footer { border-top: 1px solid var(--line); background: #ffffff; padding: 22px 0 30px; }
+  .footer-inner p { margin: 0; font-size: .84rem; color: var(--muted); line-height: 1.65; }
+  .footer-inner p strong { color: var(--navy); }
+  .footer-inner p + p { margin-top: 4px; }
+
+  .toast {
+    position: fixed; left: 50%; bottom: calc(22px + env(safe-area-inset-bottom));
+    transform: translate(-50%, 14px);
+    max-width: calc(100vw - 32px);
+    padding: 10px 18px; border-radius: 999px;
+    background: #12223a; color: #ffffff;
+    font-size: .9rem; font-weight: 700; text-align: center;
+    box-shadow: 0 10px 26px rgba(10, 24, 46, .28);
+    opacity: 0; pointer-events: none;
+    transition: opacity .2s ease, transform .2s ease;
+    z-index: 99;
+  }
+  .toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 480px) {
+    .wrap { padding-left: 14px; padding-right: 14px; }
+    .nav-inner { padding-left: 14px; padding-right: 14px; }
+    .card { padding: 16px; }
+    .drafts-card { padding: 12px 12px 16px; }
+    .mail-body { padding: 13px; font-size: .92rem; }
+    .hero { padding: 34px 0 22px; }
+  }
+  @media (min-width: 640px) {
+    .caps { grid-template-columns: 1fr 1fr; }
+    .case-grid { grid-template-columns: 1fr 1fr; }
+    .school-list { grid-template-columns: 1fr 1fr; }
+  }
+  @media (min-width: 720px) {
+    .metrics { grid-template-columns: repeat(4, 1fr); }
+  }
+  @media (min-width: 880px) {
+    .grid-3 { grid-template-columns: 1fr 1fr; }
+    .case-grid { grid-template-columns: repeat(3, 1fr); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .draft-panel.active { animation: none; }
+    .toast, .copy-btn, .action-btn, .chip, .tab, .check-bar span { transition: none; }
+  }
+
+  
+  /* ---------- Main Tab Switching (No full-page scroll) ---------- */
+  .section { display: none; scroll-margin-top: 76px; margin-top: 18px; }
+  .section.active { display: block; animation: panelIn .22s ease; }
+  .chip { cursor: pointer; font-family: inherit; }
+
+  /* ---------- Team Process & Simulation UI ---------- */
+  .team-hero {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+    padding: 18px 20px; border-radius: 16px;
+    background: linear-gradient(135deg, #132a4f 0%, #1c3f73 55%, #0f766e 100%);
+    color: #ffffff; margin-bottom: 16px;
+  }
+  .team-hero-left { flex: 1 1 280px; }
+  .team-kicker {
+    display: inline-block; font-size: .72rem; font-weight: 800; letter-spacing: .08em;
+    padding: 3px 9px; border-radius: 999px;
+    background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.28);
+    color: #ccf3ec; margin-bottom: 6px;
+  }
+  .team-hero h3 { margin: 0; font-size: 1.28rem; font-weight: 800; letter-spacing: -0.025em; color: #ffffff; }
+  .team-hero p { margin: 6px 0 0; font-size: .88rem; color: rgba(255,255,255,.88); line-height: 1.55; }
+  .team-hero-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .hero-ext-btn {
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 9px 14px; border-radius: 10px;
+    background: #ffffff; color: var(--navy); font-size: .84rem; font-weight: 800;
+    text-decoration: none; border: 0; cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,.16);
+    transition: transform .1s ease, background .15s ease;
+  }
+  .hero-ext-btn:hover { background: #e6f4f1; color: var(--teal); transform: translateY(-1px); }
+
+  .proc-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+  @media (min-width: 720px) { .proc-grid { grid-template-columns: 1fr 1fr; } }
+  .proc-step {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 14px; padding: 15px 16px; box-shadow: var(--shadow);
+  }
+  .proc-step.full { grid-column: 1 / -1; }
+  .proc-head { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+  .proc-badge {
+    display: inline-flex; align-items: center; justify-content: center;
+    padding: 3px 8px; border-radius: 7px;
+    background: var(--teal-soft); border: 1px solid var(--teal-line);
+    color: #0c645c; font-family: var(--mono); font-size: .74rem; font-weight: 800;
+    white-space: nowrap;
+  }
+  .proc-title { margin: 0; font-size: .96rem; font-weight: 800; color: var(--navy); }
+  .proc-body { margin: 0; font-size: .88rem; color: var(--ink-soft); line-height: 1.65; }
+  .proc-list { margin: 6px 0 0; padding-left: 18px; font-size: .87rem; color: var(--ink-soft); line-height: 1.65; }
+  .proc-list li + li { margin-top: 4px; }
+
+  .sim-panel {
+    margin-top: 14px; padding: 18px; border-radius: 16px;
+    background: #f8fbfd; border: 1.5px solid var(--teal-line);
+  }
+  .sim-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-bottom: 12px; }
+  .sim-head h4 { margin: 0; font-size: 1.02rem; font-weight: 800; color: var(--navy); }
+  .sim-layout { display: grid; grid-template-columns: 1fr; gap: 16px; align-items: start; }
+  @media (min-width: 760px) { .sim-layout { grid-template-columns: 310px 1fr; } }
+  .sim-controls {
+    display: grid; gap: 12px; padding: 14px; border-radius: 12px;
+    background: #ffffff; border: 1px solid var(--line);
+  }
+  .ctrl-row label {
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: .82rem; font-weight: 700; color: var(--navy); margin-bottom: 4px;
+  }
+  .ctrl-row label span { font-family: var(--mono); color: var(--teal); font-weight: 800; }
+  .ctrl-row input[type="range"] { width: 100%; accent-color: var(--teal); cursor: pointer; }
+  .sim-output {
+    background: #ffffff; border: 1px solid var(--line);
+    border-radius: 12px; padding: 14px;
+  }
+  .sim-kpis { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 12px; }
+  @media (min-width: 540px) { .sim-kpis { grid-template-columns: repeat(3, 1fr); } }
+  .sim-kpi {
+    padding: 10px 11px; border-radius: 10px;
+    background: var(--surface-soft); border: 1px solid var(--line);
+  }
+  .sim-kpi-lab { display: block; font-size: .74rem; font-weight: 700; color: var(--muted); }
+  .sim-kpi-val { display: block; margin-top: 2px; font-size: 1.12rem; font-weight: 800; color: var(--navy); font-family: var(--mono); }
+  .sim-kpi.ok { background: #e8f7f2; border-color: #b7dfd8; }
+  .sim-kpi.ok .sim-kpi-val { color: #0c645c; }
+  .sim-kpi.warn { background: #fff4e5; border-color: #f1d08a; }
+  .sim-kpi.warn .sim-kpi-val { color: #9a5b00; }
+  .sim-kpi.bad { background: #fff1f1; border-color: #f2b8b8; }
+  .sim-kpi.bad .sim-kpi-val { color: #9f1c1c; }
+  .sim-canvas { display: block; width: 100%; height: 220px; border-radius: 8px; background: #fbfdff; border: 1px solid #e6edf4; }
+
+  .quiz-box {
+    margin-top: 14px; padding: 14px; border-radius: 12px;
+    background: #ffffff; border: 1px solid var(--line);
+  }
+  .quiz-q { font-size: .92rem; font-weight: 800; color: var(--navy); margin: 0 0 10px; }
+  .quiz-opts { display: grid; gap: 7px; }
+  .quiz-opt {
+    text-align: left; padding: 9px 12px; border-radius: 10px;
+    border: 1px solid var(--line-strong); background: var(--surface-soft);
+    color: var(--ink); font-family: inherit; font-size: .86rem; font-weight: 600;
+    cursor: pointer; transition: background .15s ease, border-color .15s ease;
+  }
+  .quiz-opt:hover { background: var(--navy-soft); border-color: var(--navy-2); }
+  .quiz-opt.correct { background: #e6f6f0; border-color: #0d9488; color: #0b4f48; font-weight: 800; }
+  .quiz-opt.wrong { background: #fff1f1; border-color: #d9534f; color: #8a1c1c; }
+  .quiz-res { margin-top: 10px; font-size: .85rem; font-weight: 700; color: var(--teal); min-height: 20px; }
+
+  .case-jump-btn {
+    margin-top: 10px; align-self: flex-start;
+    display: inline-flex; align-items: center; gap: 5px;
+    padding: 6px 11px; border-radius: 9px;
+    background: var(--teal-soft); border: 1px solid var(--teal-line);
+    color: #0c645c; font-family: inherit; font-size: .78rem; font-weight: 800;
+    cursor: pointer; transition: background .15s ease, color .15s ease;
+  }
+  .case-jump-btn:hover { background: var(--teal); color: #ffffff; border-color: var(--teal); }
+  .teacher-bar {
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+    margin-bottom: 14px; padding: 13px 16px; border-radius: 14px;
+    background: var(--navy-soft); border: 1px solid #cddcee;
+  }
+  .teacher-bar p { margin: 0; font-size: .88rem; color: var(--navy); font-weight: 600; }
+
+  
+  /* ---------- Sub-tabs inside Section 03 (#cases) ---------- */
+  .sub-tabs {
+    display: flex; gap: 8px; flex-wrap: wrap;
+    margin: 0 0 16px; padding: 6px;
+    border-radius: 14px; background: #e8eef5; border: 1px solid var(--line-strong);
+  }
+  .sub-tab {
+    flex: 1 1 180px;
+    display: inline-flex; align-items: center; justify-content: center; gap: 7px;
+    padding: 10px 14px; border-radius: 10px;
+    border: 1px solid transparent; background: transparent;
+    color: var(--ink-soft); font-family: inherit; font-size: .88rem; font-weight: 800;
+    cursor: pointer; transition: background .15s ease, color .15s ease, box-shadow .15s ease;
+  }
+  .sub-tab:hover { color: var(--navy); background: rgba(255,255,255,.65); }
+  .sub-tab.active {
+    background: #ffffff; color: var(--navy); border-color: var(--line);
+    box-shadow: 0 4px 12px rgba(16, 36, 66, .08);
+  }
+  .sub-tab .pill-mini {
+    font-size: .68rem; font-weight: 800; padding: 2px 6px; border-radius: 6px;
+    background: var(--teal-soft); color: #0c645c;
+  }
+  .sub-tab.active .pill-mini { background: var(--teal); color: #ffffff; }
+  .sub-panel { display: none; }
+  .sub-panel.active { display: block; animation: panelIn .22s ease; }
+
+  /* ---------- Story Cards & Simulators ---------- */
+  .story-flow { display: grid; gap: 14px; }
+  .story-card {
+    background: var(--surface); border: 1px solid var(--line);
+    border-radius: 16px; padding: 18px 20px; box-shadow: var(--shadow);
+  }
+  .story-card.sim-highlight {
+    border-color: var(--teal-line);
+    background: linear-gradient(180deg, #ffffff 0%, #f7fbfb 100%);
+  }
+  .story-head { margin-bottom: 10px; }
+  .story-act {
+    display: inline-block; font-family: var(--mono); font-size: .72rem; font-weight: 800;
+    letter-spacing: .04em; padding: 3px 9px; border-radius: 7px;
+    background: var(--navy-soft); color: var(--navy); border: 1px solid #c9d9ee;
+    margin-bottom: 6px;
+  }
+  .sim-highlight .story-act { background: var(--teal-soft); color: #0c645c; border-color: var(--teal-line); }
+  .story-head h4 { margin: 0; font-size: 1.06rem; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; line-height: 1.38; }
+  .story-text { margin: 0; font-size: .9rem; color: var(--ink-soft); line-height: 1.7; }
+
+  .concept-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 6px; }
+  @media (min-width: 680px) { .concept-grid { grid-template-columns: 1fr 1fr; } }
+  .concept-item {
+    padding: 12px 14px; border-radius: 12px;
+    background: var(--surface-soft); border: 1px solid var(--line);
+  }
+  .concept-tag {
+    display: inline-block; font-size: .8rem; font-weight: 800; color: #0c645c;
+    background: var(--teal-soft); border: 1px solid var(--teal-line);
+    padding: 2px 8px; border-radius: 7px; margin-bottom: 6px;
+  }
+  .concept-item p { margin: 0; font-size: .86rem; color: var(--ink-soft); line-height: 1.62; }
+
+  .exp-grid { display: grid; grid-template-columns: 1fr; gap: 10px; margin-top: 6px; }
+  @media (min-width: 680px) { .exp-grid { grid-template-columns: 1fr 1fr; } }
+  .exp-box {
+    padding: 13px 15px; border-radius: 12px;
+    background: var(--surface-soft); border: 1px solid var(--line);
+  }
+  .exp-box strong { display: block; font-size: .88rem; color: var(--navy); margin-bottom: 4px; }
+
+  .scenario-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .scen-btn {
+    flex: 1 1 200px;
+    padding: 9px 12px; border-radius: 10px;
+    border: 1px solid var(--line-strong); background: #ffffff;
+    color: var(--ink-soft); font-family: inherit; font-size: .83rem; font-weight: 800;
+    cursor: pointer; transition: all .15s ease;
+  }
+  .scen-btn:hover { border-color: var(--navy-2); color: var(--navy); background: var(--navy-soft); }
+  .scen-btn.active { background: var(--navy); border-color: var(--navy); color: #ffffff; box-shadow: 0 6px 14px rgba(19,42,79,.18); }
+
+  .sim-select {
+    width: 100%; padding: 8px 10px; border-radius: 9px;
+    border: 1px solid var(--line-strong); background: var(--surface-soft);
+    color: var(--navy); font-family: inherit; font-size: .85rem; font-weight: 700;
+  }
+  .dual-canvas { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  @media (min-width: 640px) { .dual-canvas { grid-template-columns: 240px 1fr; } }
+  .story-insight {
+    margin-top: 10px; padding: 11px 13px; border-radius: 10px;
+    background: var(--teal-soft); border: 1px solid var(--teal-line);
+    color: #0b4f48; font-size: .85rem; font-weight: 700; line-height: 1.58;
+  }
+  .story-insight.warn { background: var(--amber-bg); border-color: var(--amber-line); color: var(--amber); }
+  .story-insight.bad { background: var(--danger-bg); border-color: var(--danger-line); color: #8a1c1c; }
+
+  .sched-pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .sched-pill {
+    font-family: var(--mono); font-size: .76rem; font-weight: 800;
+    padding: 4px 9px; border-radius: 999px;
+    background: var(--navy-soft); color: var(--navy); border: 1px solid #c9d9ee;
+  }
+  .quiz-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 10px; }
+  .quiz-stability { font-family: var(--mono); font-size: .8rem; font-weight: 800; color: var(--navy); }
+  .quiz-nav { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+
+  /* ---------- Print ---------- */
+  @media print {
+    @page { size: A4; margin: 14mm 12mm; }
+    html, body { background: #ffffff !important; }
+    body { font-size: 10pt; line-height: 1.55; color: #111111; }
+    .wrap { max-width: none; padding: 0; }
+    .hero { padding: 0 0 10px; background: none !important; overflow: visible; }
+    .hero::before { display: none; }
+    .hero-title { font-size: 19pt; }
+    .nav, .tabs, .copy-btn, .reset-btn, .toast, .no-print, .screen-only, .map-frame, .photo-pill, .map-links { display: none !important; }
+    .print-only { display: block !important; }
+    .card, .case-card, .school-card, .metric { box-shadow: none !important; border: 1px solid #c7d2df !important; }
+    .card { padding: 12px; }
+    .case-card, .school-card, .metric, .kv-row, .alert { break-inside: avoid; page-break-inside: avoid; }
+    .school-visual { height: auto; padding: 10px 12px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .section { display: block !important; margin-top: 16px; scroll-margin-top: 0; }
+    .sec-title { font-size: 13.5pt; }
+    .sub-h { margin-top: 14px; }
+    .draft-panel, .sub-panel { display: block !important; }
+    .draft-panel + .draft-panel { border-top: 2px dashed #94a3b8; margin-top: 14px; padding-top: 12px; }
+    .mail-body, .bio { background: #ffffff !important; border: 1px solid #d5dde7; font-size: 9.4pt; line-height: 1.52; }
+    .recipient { background: #ffffff !important; }
+    .note, .note-line, .alert, .ksummary, .format-banner, .link-box { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    a { color: #132a4f !important; text-decoration: none !important; }
+    .url-link { border-bottom: 0; }
+    .flow { overflow: visible !important; flex-wrap: wrap !important; }
+    .metric-val { font-size: 13.5pt; }
+    .check-item input[type="checkbox"] { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .check-item.done .check-text { color: #333333; }
+  }
+</style>
+</head>
+<body>
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true" focusable="false">
+  <symbol id="i-copy" viewBox="0 0 24 24">
+    <rect x="9" y="9" width="11" height="11" rx="2"></rect>
+    <path d="M5 15V6a2 2 0 0 1 2-2h9"></path>
+  </symbol>
+  <symbol id="i-link" viewBox="0 0 24 24">
+    <path d="M10 14a4.5 4.5 0 0 0 6.4 0l2.2-2.2a4.5 4.5 0 0 0-6.4-6.4l-1.2 1.2"></path>
+    <path d="M14 10a4.5 4.5 0 0 0-6.4 0l-2.2 2.2a4.5 4.5 0 0 0 6.4 6.4l1.2-1.2"></path>
+  </symbol>
+  <symbol id="i-map" viewBox="0 0 24 24">
+    <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z"></path>
+    <circle cx="12" cy="11" r="2.2"></circle>
+  </symbol>
+  <symbol id="i-cam" viewBox="0 0 24 24">
+    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+    <circle cx="12" cy="13" r="4"></circle>
+  </symbol>
+</svg>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>KOREA–VIETNAM SCIENCE EXCHANGE · PROPOSAL KIT</p>
+    <h1 class="hero-title">한-베트남 과학 국제협력수업 제안 키트</h1>
+    <p class="hero-sub">김형진 (서울 대원고등학교 · 적정기술학회 이사) | 2026-12-29 개정본</p>
+    <ul class="badges" aria-label="핵심 요약">
+      <li class="badge badge-navy">비실시간 과제·피드백형</li>
+      <li class="badge badge-teal">8개 반 50개 팀 · 평균 진행률 89%</li>
+      <li class="badge badge-navy">국문·영문·베트남어 메일 4종</li>
+    </ul>
+    <p class="hero-hint screen-only">상단 탭을 눌러 <strong>메일 초안 · 운영 사례 · 1학년 8반 탐구활동(프로세스·시뮬레이션) · 국제대회 · 교사 약력 · 베트남 추천 학교</strong>를 한눈에 확인하실 수 있습니다.</p>
+  </div>
+</header>
+
+<nav class="nav" aria-label="주요 섹션 탭">
+  <div class="nav-inner" id="navRow" role="tablist" aria-label="제안 키트 섹션 선택">
+    <button type="button" class="chip active" role="tab" data-section="emails" aria-controls="emails" aria-selected="true">메일 초안</button>
+    <button type="button" class="chip" role="tab" data-section="platform" aria-controls="platform" aria-selected="false">운영 사례</button>
+    <button type="button" class="chip" role="tab" data-section="cases" aria-controls="cases" aria-selected="false">1학년 8반 탐구활동</button>
+    <button type="button" class="chip" role="tab" data-section="competition" aria-controls="competition" aria-selected="false">국제대회</button>
+    <button type="button" class="chip" role="tab" data-section="profile" aria-controls="profile" aria-selected="false">협력학교 운영 교사 약력</button>
+    <button type="button" class="chip" role="tab" data-section="schools" aria-controls="schools" aria-selected="false">베트남 학교</button>
+    <button type="button" class="chip" role="tab" data-section="checklist" aria-controls="checklist" aria-selected="false">체크리스트</button>
+  </div>
+</nav>
+
+<main class="wrap main">
+
+  <!-- ============ 01 이메일 초안 ============ -->
+  <section class="section active" id="emails" aria-labelledby="h-emails">
+    <div class="sec-head">
+      <span class="sec-num">01</span>
+      <h2 class="sec-title" id="h-emails">대상별 이메일 초안 4종</h2>
+    </div>
+
+    <div class="card drafts-card">
+      <div class="tabs" role="tablist" aria-label="이메일 초안 선택">
+        <button type="button" class="tab" role="tab" id="tab-1" aria-controls="draft-1" aria-selected="true" tabindex="0"><span class="tab-flag">DRAFT 1</span>교육청 국제협력부서<span class="tab-lang">국문</span></button>
+        <button type="button" class="tab" role="tab" id="tab-2" aria-controls="draft-2" aria-selected="false" tabindex="-1"><span class="tab-flag">DRAFT 2</span>호치민시한국교육원<span class="tab-lang">국문</span></button>
+        <button type="button" class="tab" role="tab" id="tab-3" aria-controls="draft-3" aria-selected="false" tabindex="-1"><span class="tab-flag">DRAFT 3</span>베트남 고등학교·영재고<span class="tab-lang">English</span></button>
+        <button type="button" class="tab" role="tab" id="tab-4" aria-controls="draft-4" aria-selected="false" tabindex="-1"><span class="tab-flag">DRAFT 4</span>베트남 고등학교·영재고<span class="tab-lang">Tiếng Việt</span></button>
+      </div>
+
+      <!-- Draft 1 -->
+      <article class="draft-panel active" id="draft-1" role="tabpanel" aria-labelledby="tab-1">
+        <header class="draft-head">
+          <div class="draft-kicker">DRAFT 1 · 교육청 국제협력부서 · 국문</div>
+          <h3 class="draft-title">한-베트남 고등학교 매칭 · 사업 연계 협조 요청</h3>
+          <p class="draft-purpose"><strong>목적</strong> · 베트남(호찌민·나트랑 등) 협력 가능 고등학교 추천·공식 매칭 절차, 교육청 연계 사업·지원 가능 여부 문의</p>
+        </header>
+
+        <div class="field">
+          <div class="field-top"><span class="field-label">받는 사람</span></div>
+          <div class="recipient">[교육청 국제협력부서 담당자 이메일 입력]</div>
+        </div>
+
+        <div class="field">
+          <div class="field-top">
+            <span class="field-label">제목</span>
+            <button type="button" class="copy-btn" data-copy="#d1-subject"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg>제목 복사</button>
+          </div>
+          <div class="subject-box" id="d1-subject">[국제협력수업 제안] 한-베트남 고등학교 과학탐구(적정기술·AI) 비실시간 공동 수업 및 국제대회 연계 매칭 협조 요청</div>
+        </div>
+
+        <div class="field">
+          <div class="field-top">
+            <span class="field-label">본문</span>
+            <div class="btn-row">
+              <button type="button" class="copy-btn" data-copy="#d1-body"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg>본문 복사</button>
+              <button type="button" class="copy-btn primary" data-copy-both="#d1-subject|#d1-body"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg>제목+본문 복사</button>
+            </div>
+          </div>
+          <div class="mail-body" id="d1-body">안녕하세요. 서울 대원고등학교에서 과학(물리)을 가르치는 교사 김형진입니다.
+
+저는 학생 주도 과학탐구(세상의 문제해결 프로젝트)를 베트남 고등학교와의 국제 공동 수업으로 확장하고, 그 결과물을 「적정기술 아이디어스케치대회(국제대회)」 출품으로 연계하는 국제협력수업을 기획하고 있습니다.
+
+이와 관련하여 베트남(호찌민시·나트랑 등) 내 협력 가능한 고등학교 추천과 공식 매칭 절차, 그리고 교육청 차원의 연계 사업·지원 가능 여부를 문의드리고자 연락드렸습니다.
+
+■ 운영 형태: 비실시간 과제 수행 및 상호 피드백형 온라인 수업
+- 실시간 화상 수업 대신, 양국 학교가 각 학교별로 여러 팀을 구성해 온라인 워크시트에 과제를 작성·제출하고 서로의 탐구 과정에 피드백을 주고받는 방식입니다.
+- 제가 두 학교 학생들의 생각과 아이디어를 재료로 학생들과 논의하며 주간 피드백부터 최종 발표 및 대회 출품까지 함께 지도할 수 있습니다. 물론 베트남 학교 선생님께서도 함께 피드백에 참여해 주시면 더욱 좋습니다.
+- 시차와 양국 정규 학사 일정의 충돌을 최소화하고, 각 학교 일정에 맞춰 유연하게 운영할 수 있습니다.
+
+■ 활용 플랫폼: https://ku9545.github.io/inquiry2026 (직접 개발·현장 검증)
+- 10단계 탐구 워크시트: 0 팀 → 이번 주 한 일 → 1 왜? → 2 선행탐색 → 3 문제정의 → 3-1 알아야 할 지식 → 4 아이디어 → 5 검증 → 5+ 시뮬레이션 → 6 사용자 피드백
+- 팀원 공동 작성·자동 저장, 주간 제출, 첨부 자료(사진·문서·PDF·PPT), 교사용 대시보드, AI 피드백용 내보내기 및 피드백 붙여 넣기, 제출 현황 CSV, 인쇄·PDF 출력
+- 운영 실적: 8개 반 50개 팀, 평균 진행률 89% (참고 체험: 8반 · 아이디 test / 비밀번호 test)
+
+■ 학생 탐구 사례 (1학년 8반, 익명)
+- 청각장애인을 위한 긴급차량 사이렌 방향 감지기 (마이크 배열 TDOA·상호상관 + AI 소리 분류 모델)
+- 드론 건물풍 충전 (건물 사이·옥상 기류와 날개 피치각 연구 + HTML 시뮬레이션)
+- 뿌리 화분 '기억화분' (도시 재개발 속 노거수 보호, 태양 고도·프레넬 투과율 분석, 1,000가구 몬테카를로 시뮬레이션, 주민 인터뷰)
+- 이 외에도 우산 물기 자동 제거 보관함, AI 맞춤형 인출 학습·복습 타이밍 시스템, 학생용 하중 분산 책가방, 청동기 유물 부식 방지 프로젝트 등 7개 팀이 탐구를 진행했습니다.
+
+■ 국제대회 연계: 적정기술 아이디어스케치대회
+- 2016년부터 운영해 온 대회이며, 대회 소개 영상 「2022 적정기술아이디어스케치대회 소개」(2분 24초): https://youtu.be/fY5vfw6-lEM
+- 2024년 제9회 대회 공개 자료 기준: 국내외 중고등학생 2~5인 팀 대상, 물·에너지·교육·농축산 등 현장 전문가 멘토링 + 온라인 병행 워크숍 → 최종 발표·시상
+- 각 학교별 팀(여러 팀)이 서로의 아이디어를 공유·피드백하며 탐구를 발전시킨 뒤, 각 팀의 결과물을 최종 발표 및 국제대회 출품으로 연계하는 것을 목표로 합니다. (차기 회차의 정확한 일정·참가 요강은 추후 확인이 필요합니다.)
+
+■ 방문 일정
+- 2027년 1월 4일~11일 베트남(호찌민·나트랑)을 방문할 예정입니다. 이 기간에 학교 방문이나 담당자 면담이 가능하다면 함께 논의드리고 싶습니다.
+
+■ 학교 소개: 서울 대원고등학교
+- 서울 대원고등학교는 대원외고·대원국제중과 함께 학교법인 대원학원에 소속된 1978년 개교의 전통 있는 서울 사립 명문 고등학교입니다.
+- 서울시교육청 지정 인공지능(AI) 선도학교, AI 데이터 리터러시 모델학교, 소프트웨어(SW) 교과 특성화학교, 과학 영재학급(영재교육기관) 등을 두루 운영하며 수리·과학과 AI·SW 융합 교육에서 선도적인 역할을 해 왔습니다.
+- 현재도 다수의 학생 팀이 실생활의 문제를 과학적·데이터 기반으로 탐구하고 시뮬레이션으로 검증하는 프로젝트 수업을 활발히 수행하고 있어, 베트남 명문고 학생들과 수준 높은 국제 공동 탐구를 진행하기에 최적의 역량을 갖추고 있습니다.
+
+편하신 방법으로 회신 주시면 상세 운영안과 수업 개요서를 보내드리겠습니다. 감사합니다.
+
+김형진 / 서울 대원고등학교 교사 / 적정기술학회 이사 / 010-5595-9614 / darline2@snu.ac.kr</div>
+        </div>
+      </article>
+
+      <!-- Draft 2 -->
+      <article class="draft-panel" id="draft-2" role="tabpanel" aria-labelledby="tab-2">
+        <header class="draft-head">
+          <div class="draft-kicker">DRAFT 2 · 호치민시한국교육원 · 국문</div>
+          <h3 class="draft-title">한국어 채택 명문고 매칭 · 협조 요청</h3>
+          <p class="draft-purpose"><strong>목적</strong> · 레뀌돈고등학교·투득고등학교 등 한국어 채택 명문고 및 과학·STEM 교류 의지가 있는 현지 학교 매칭·담당자 연결·공문 협조 절차 조언 요청</p>
+        </header>
+
+        <div class="field">
+          <div class="field-top"><span class="field-label">받는 사람</span></div>
+          <div class="recipient">[호치민시한국교육원 담당자 이메일 입력]</div>
+        </div>
+
+        <div class="field">
+          <div class="field-top">
+            <span class="field-label">제목</span>
+            <button type="button" class="copy-btn" data-copy="#d2-subject"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg>제목 복사</button>
+          </div>
+          <div class="subject-box" id="d2-subject">[국제협력수업 문의] 한-베트남 고등학교 과학(적정기술·AI) 비실시간 공동 수업 파트너 학교 추천 요청</div>
+        </div>
+
+        <div class="field">
+          <div class="field-top">
+            <span class="field-label">본문</span>
+            <div class="btn-row">
+              <button type="button" class="copy-btn" data-copy="#d2-body"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg>본문 복사</button>
+              <button type="button" class="copy-btn primary" data-copy-both="#d2-subject|#d2-body"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg>제목+본문 복사</button>
+            </div>
+          </div>
+          <div class="mail-body" id="d2-body">안녕하세요. 서울 대원고등학교에서 과학(물리)을 가르치는 교사 김형진입니다.
+
+한국어 교육과 한-베 교육 교류를 지원해 주시는 교육원의 활동에 깊이 감사드립니다. 저는 내년 1월 베트남(호찌민·나트랑) 방문을 계기로, 베트남 고등학교와 함께하는 과학탐구(세상의 문제해결 프로젝트) 국제 공동 수업을 추진하고자 합니다.
+
+특히 레뀌돈고등학교, 투득고등학교 등 한국어 채택교나 과학·STEM 교류 의지가 있는 현지 고등학교와 비실시간 과제 수행 및 피드백형 온라인 공동 수업을 진행하고, 학생 팀들의 결과물을 「적정기술 아이디어스케치대회(국제대회)」에 함께 출품하는 프로그램을 구상하고 있습니다.
+
+적합한 협력 학교 추천이나 담당자 연결, 공문 협조 절차에 대해 조언을 얻을 수 있을지 여쭙습니다.
+
+■ 운영 형태: 비실시간 과제 수행 및 상호 피드백형 온라인 수업
+- 양국 학교가 각 학교별로 여러 팀을 구성해 같은 온라인 워크시트에 과제를 작성·제출하고, 서로의 아이디어를 보며 피드백을 주고받는 방식입니다.
+- 제가 두 학교 학생들의 생각을 재료로 학생들과 논의하며 주간 피드백부터 최종 발표 및 대회 출품까지 함께 지도할 수 있으며, 베트남 현지 선생님께서도 함께 피드백해 주시면 더욱 좋습니다.
+- 시차와 정규 학사 일정의 충돌을 최소화하여 한국어반·정규 수업과 병행하기에 부담이 적습니다.
+
+■ 활용 플랫폼: https://ku9545.github.io/inquiry2026 (직접 개발·현장 검증)
+- 10단계 탐구 워크시트: 0 팀 → 이번 주 한 일 → 1 왜? → 2 선행탐색 → 3 문제정의 → 3-1 알아야 할 지식 → 4 아이디어 → 5 검증 → 5+ 시뮬레이션 → 6 사용자 피드백
+- 팀원 공동 작성·자동 저장, 주간 제출, 첨부 자료(사진·문서·PDF·PPT), 교사용 대시보드, AI 피드백용 내보내기 및 피드백 붙여 넣기, 제출 현황 CSV, 인쇄·PDF 출력
+- 운영 실적: 8개 반 50개 팀, 평균 진행률 89% (참고 체험: 8반 · 아이디 test / 비밀번호 test)
+
+■ 학생 탐구 사례 (1학년 8반, 익명)
+- 청각장애인을 위한 긴급차량 사이렌 방향 감지기 (TDOA·상호상관(IEEE) + UrbanSound8K 기반 AI 분류 모델)
+- 우산 물기 자동 제거 보관함 (안전보건공단 자료, 흡수·증발 원리 + Python 건조 시뮬레이션)
+- 뿌리 화분 '기억화분' (도시화·재개발 문제, 태양 고도·프레넬 투과율, 1,000가구 몬테카를로 시뮬레이션, 관리사무소·주민 인터뷰)
+
+■ 국제대회 연계: 적정기술 아이디어스케치대회
+- 2016년부터 운영해 온 대회이며, 대회 소개 영상 「2022 적정기술아이디어스케치대회 소개」(2분 24초): https://youtu.be/fY5vfw6-lEM
+- 2024년 제9회 대회 공개 자료 기준: 국내외 중고등학생 2~5인 팀 대상, 물·에너지·교육·농축산 등 현장 전문가 멘토링 + 온라인 병행 워크숍 → 최종 발표·시상
+- 각 학교별 여러 팀이 서로 피드백을 주고받으며 탐구를 발전시키고, 각 팀의 결과물을 최종 발표 및 국제대회 출품으로 연계하고자 합니다. (차기 회차의 정확한 일정·참가 요강은 추후 확인이 필요합니다.)
+
+■ 방문 일정
+- 2027년 1월 4일~11일 베트남(호찌민·나트랑) 방문 예정입니다. 이 기간에 학교 방문이나 담당자 면담이 가능하다면 좋겠습니다.
+
+■ 학교 소개: 서울 대원고등학교
+- 서울 대원고등학교는 대원외고·대원국제중과 함께 학교법인 대원학원에 소속된 1978년 개교의 전통 있는 서울 사립 명문 고등학교입니다.
+- 서울시교육청 지정 인공지능(AI) 선도학교, AI 데이터 리터러시 모델학교, 소프트웨어(SW) 교과 특성화학교, 과학 영재학급(영재교육기관) 등을 두루 운영하며 수리·과학과 AI·SW 융합 교육에서 선도적인 역할을 해 왔습니다.
+- 현재도 다수의 학생 팀이 실생활의 문제를 과학적·데이터 기반으로 탐구하고 시뮬레이션으로 검증하는 프로젝트 수업을 활발히 수행하고 있어, 베트남 명문고 학생들과 수준 높은 국제 공동 탐구를 진행하기에 최적의 역량을 갖추고 있습니다.
+
+귀한 시간 내어 읽어 주셔서 감사합니다. 회신 기다리겠습니다.
+
+김형진 / 서울 대원고등학교 교사 / 적정기술학회 이사 / 010-5595-9614 / darline2@snu.ac.kr</div>
+        </div>
+      </article>
+
+      <!-- Draft 3 -->
+      <article class="draft-panel" id="draft-3" role="tabpanel" aria-labelledby="tab-3">
+        <header class="draft-head">
+          <div class="draft-kicker">DRAFT 3 · 베트남 고등학교·영재고 · ENGLISH</div>
+          <h3 class="draft-title">STEM · Appropriate Technology Joint Project Proposal</h3>
+          <p class="draft-purpose"><strong>목적</strong> · Asynchronous online joint project ("Solving Real-World Problems") co-developing student ideas toward the International Appropriate Technology Idea Sketch Competition</p>
+        </header>
+
+        <div class="field">
+          <div class="field-top"><span class="field-label">받는 사람</span></div>
+          <div class="recipient">[School Principal / Science Dept. Email]</div>
+        </div>
+
+        <div class="field">
+          <div class="field-top">
+            <span class="field-label">제목</span>
+            <button type="button" class="copy-btn" data-copy="#d3-subject"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg>제목 복사</button>
+          </div>
+          <div class="subject-box" id="d3-subject">Proposal for Korea-Vietnam Asynchronous Joint Science &amp; Appropriate Technology Project</div>
+        </div>
+
+        <div class="field">
+          <div class="field-top">
+            <span class="field-label">본문</span>
+            <div class="btn-row">
+              <button type="button" class="copy-btn" data-copy="#d3-body"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg>본문 복사</button>
+              <button type="button" class="copy-btn primary" data-copy-both="#d3-subject|#d3-body"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg>제목+본문 복사</button>
+            </div>
+          </div>
+          <div class="mail-body" id="d3-body" lang="en">Dear Principal and Science Faculty,
+
+My name is Hyungjin Kim, a physics teacher at Daewon High School in Seoul, South Korea, and a board member of the Appropriate Technology Society of Korea (ASAT).
+
+I am writing to propose an asynchronous international collaborative science project connecting students at your school with students in Seoul. In my "Solving Real-World Problems" science inquiry program, students use science, data, and AI tools to identify local challenges and design practical, sustainable solutions. Our goal is for multiple student teams from each school to develop their own projects while exchanging ideas and constructive feedback online, leading to final presentations and submissions to the International Appropriate Technology Idea Sketch Competition, which I have organized since 2016.
+
+■ Format: Asynchronous Task-and-Feedback Online Course
+- Instead of live video classes, each school forms multiple student teams who write and submit their work on a shared online worksheet and exchange feedback across both schools.
+- Drawing on the ideas from both schools' students as shared discussion material, I can discuss with the students, provide weekly feedback, and guide teams through their final presentations and competition entries. Of course, it would be even better if teachers from your school also join in giving feedback.
+- This minimizes time-zone and timetable conflicts and can run alongside regular classes in both schools.
+
+■ Platform: https://ku9545.github.io/inquiry2026 (developed in-house, tested in real classrooms)
+- 10-step inquiry worksheet: 0 Team → Weekly Log → 1 Why? → 2 Background Research → 3 Problem Definition → 3-1 Knowledge Needed → 4 Ideas → 5 Verification → 5+ Simulation → 6 User Feedback
+- Co-editing and auto-save for team members, weekly submission, attachments (photos, documents, PDF, PPT), teacher dashboard, export for AI-assisted feedback and pasting feedback back, CSV submission status, and print/PDF output
+- Track record: 50 teams in 8 classes, average completion rate 89% (demo access: class 8, ID "test", password "test")
+
+■ Sample student projects (Grade 10 / Class 8, anonymized)
+- A siren-direction detector for deaf and hard-of-hearing pedestrians (TDOA and cross-correlation based on IEEE work, plus an UrbanSound8K-trained AI classifier)
+- A drone-charging device that uses wind between buildings (study of airflow and blade pitch angle, with an HTML simulation)
+- "Memory Tree Pot": protecting old trees in urban redevelopment (solar altitude and Fresnel transmittance, a 1,000-household Monte Carlo simulation, and interviews with residents)
+
+■ Linked international competition: Appropriate Technology Idea Sketch Competition
+- Promo video (2 min 24 sec): https://youtu.be/fY5vfw6-lEM ("2022 Appropriate Technology Idea Sketch Competition Introduction")
+- Based on public information from the 9th edition (2024): teams of 2–5 secondary school students from Korea and abroad; field-expert mentoring in water, energy, education, agriculture and more, with online workshops, leading to final presentations and awards.
+- Each school's teams will develop their own projects while sharing ideas and feedback with each other, preparing for the final presentation and competition submission. (The exact schedule and guidelines for the next edition need to be confirmed.)
+
+■ Visit
+- I will visit Vietnam (Ho Chi Minh City and Nha Trang) from January 4 to 11, 2027. I would be glad to discuss this collaboration by email or, if convenient, through a short introductory call or a visit during that period.
+
+■ About Daewon High School (Seoul, Korea)
+- Founded in 1978 in Seoul under the Daewon Educational Foundation (which also operates Daewon Foreign Language High School and Daewon International Middle School), Daewon High School is a well-established private high school with nearly 50 years of academic tradition and over 34,000 alumni.
+- Officially designated by the Seoul Metropolitan Office of Education as an AI Lead School, AI Data Literacy Model School, Software (SW) Curriculum Specialized School, and a Science Gifted Education Institution, Daewon excels in STEM, data science, and AI-integrated education.
+- Our students actively engage in real-world scientific inquiry, coding, and simulation-based projects—making them ideal research partners for collaborative international STEM exchanges.
+
+I would be glad to share a concise one-page syllabus and a detailed schedule. Please let me know if your science department would be interested in exploring this partnership.
+
+Warm regards,
+
+Hyungjin Kim / Physics Teacher, Daewon High School / Board Member, Appropriate Technology Society of Korea (ASAT) / +82-10-5595-9614 / darline2@snu.ac.kr</div>
+        </div>
+
+        <div class="ksummary">
+          <div class="ksummary-head"><span class="tag-soft teal-soft">국문 요약</span><strong>영문 초안 핵심만 빠르게 훑어보기</strong></div>
+          <ul>
+            <li><strong>제안</strong> · 한-베 고등학교 비실시간 과제·피드백형 과학탐구 공동 수업</li>
+            <li><strong>운영</strong> · 학교별 여러 팀 구성 → 온라인 워크시트 주간 제출 → 두 학교 학생들의 생각을 재료로 논의·상호 피드백 및 최종 발표·대회 지도 (베트남 현지 교사 공동 피드백 환영)</li>
+            <li><strong>플랫폼</strong> · https://ku9545.github.io/inquiry2026 — 10단계 워크시트, 공동 작성·자동 저장, 첨부, 교사 대시보드, AI 피드백용 내보내기, CSV·PDF</li>
+            <li><strong>실적</strong> · 8개 반 50개 팀 · 평균 진행률 89% (참고 체험: 8반 · 아이디 test / 비밀번호 test)</li>
+            <li><strong>연계 대회</strong> · 적정기술 아이디어스케치대회(2016~) — 2024년 제9회 기준 국내외 중고등학생 2~5인 팀 대상, 현장 전문가 멘토링 + 워크숍, 홍보영상 https://youtu.be/fY5vfw6-lEM (2분 24초)</li>
+            <li><strong>학교 소개</strong> · 1978년 개교 대원학원 사립 명문고 · 서울시교육청 지정 AI 선도학교·AI 데이터 리터러시 모델학교·SW 특성화학교·과학 영재교육기관</li>
+            <li><strong>방문</strong> · 2027년 1월 4일~11일 (호찌민·나트랑)</li>
+            <li><strong>문의</strong> · 김형진 · 010-5595-9614 · darline2@snu.ac.kr</li>
+          </ul>
+        </div>
+      </article>
+
+      <!-- Draft 4 (NEW: Vietnamese) -->
+      <article class="draft-panel" id="draft-4" role="tabpanel" aria-labelledby="tab-4">
+        <header class="draft-head">
+          <div class="draft-kicker">DRAFT 4 · 베트남 고등학교·영재고 · TIẾNG VIỆT (베트남어)</div>
+          <h3 class="draft-title">Đề xuất dự án hợp tác giảng dạy Khoa học &amp; Công nghệ Thích hợp Việt - Hàn</h3>
+          <p class="draft-purpose"><strong>목적</strong> · 현지 학교장·과학교과부서·대외협력 담당자에게 베트남어로 직접 발송하는 비실시간 공동 과학탐구 수업 및 국제대회 연계 제안 메일</p>
+        </header>
+
+        <div class="field">
+          <div class="field-top"><span class="field-label">받는 사람</span></div>
+          <div class="recipient">[Email Ban Giám hiệu / Tổ Khoa học Tự nhiên của trường]</div>
+        </div>
+
+        <div class="field">
+          <div class="field-top">
+            <span class="field-label">제목</span>
+            <button type="button" class="copy-btn" data-copy="#d4-subject"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg>제목 복사</button>
+          </div>
+          <div class="subject-box" id="d4-subject" lang="vi">[Đề xuất hợp tác quốc tế] Dự án học tập trực tuyến không đồng bộ môn Khoa học &amp; Công nghệ Thích hợp Việt Nam - Hàn Quốc</div>
+        </div>
+
+        <div class="field">
+          <div class="field-top">
+            <span class="field-label">본문</span>
+            <div class="btn-row">
+              <button type="button" class="copy-btn" data-copy="#d4-body"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg>본문 복사</button>
+              <button type="button" class="copy-btn primary" data-copy-both="#d4-subject|#d4-body"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg>제목+본문 복사</button>
+            </div>
+          </div>
+          <div class="mail-body" id="d4-body" lang="vi">Kính gửi Ban Giám hiệu và Quý Thầy Cô Tổ Khoa học Tự nhiên,
+
+Tôi tên là Hyungjin Kim, hiện là giáo viên Vật lý tại Trường Trung học phổ thông Daewon (Seoul, Hàn Quốc) và là Ủy viên Ban Chấp hành Hội Công nghệ Thích hợp Hàn Quốc (ASAT).
+
+Tôi viết thư này để trân trọng đề xuất một chương trình hợp tác giảng dạy khoa học quốc tế theo hình thức trực tuyến không đồng bộ, kết nối học sinh của Quý trường với học sinh tại Seoul. Trong chương trình nghiên cứu khoa học "Dự án Giải quyết các Vấn đề Thực tiễn" do tôi giảng dạy, học sinh sử dụng kiến thức khoa học, dữ liệu và công cụ AI để phát hiện các vấn đề xung quanh và thiết kế giải pháp thực tế, bền vững. Mục tiêu của chúng tôi là để mỗi trường thành lập nhiều nhóm học sinh tự phát triển đề tài của mình, đồng thời chia sẻ ý tưởng và góp ý lẫn nhau trực tuyến, hướng tới buổi thuyết trình cuối khóa và tham gia "Cuộc thi Phác thảo Ý tưởng Công nghệ Thích hợp Quốc tế" (Appropriate Technology Idea Sketch Competition) do tôi trực tiếp điều hành từ năm 2016.
+
+■ Hình thức tổ chức: Học tập trực tuyến không đồng bộ (Giao nhiệm vụ &amp; Phản hồi lẫn nhau hằng tuần)
+- Thay vì các buổi học video trực tiếp, mỗi trường sẽ thành lập nhiều nhóm học sinh để hoàn thành, nộp bài trên phiếu nghiên cứu trực tuyến và trao đổi, góp ý lẫn nhau giữa hai trường.
+- Dựa trên những ý tưởng của học sinh hai trường làm chất liệu thảo luận, tôi có thể trực tiếp trao đổi cùng học sinh, đưa ra phản hồi hằng tuần cũng như hướng dẫn các nhóm chuẩn bị cho buổi thuyết trình cuối khóa và dự thi. Tất nhiên, nếu Quý Thầy Cô của trường cùng tham gia nhận xét và phản hồi thì chương trình sẽ càng thêm ý nghĩa và hiệu quả.
+- Hình thức này giúp giảm thiểu tối đa chênh lệch múi giờ và sự xung đột với thời khóa biểu chính khóa, dễ dàng triển khai song song với chương trình học của cả hai trường.
+
+■ Nền tảng sử dụng: https://ku9545.github.io/inquiry2026 (tự phát triển và đã kiểm chứng thực tế tại lớp học)
+- Phiếu nghiên cứu 10 bước: 0 Nhóm → Nhật ký tuần → 1 Lý do? → 2 Tìm hiểu tiền đề → 3 Xác định vấn đề → 3-1 Kiến thức cần thiết → 4 Ý tưởng → 5 Kiểm chứng → 5+ Mô phỏng → 6 Phản hồi người dùng
+- Hỗ trợ làm việc nhóm đồng thời và tự động lưu, nộp bài hằng tuần, đính kèm tài liệu (ảnh, văn bản, PDF, PPT), bảng điều khiển cho giáo viên, xuất dữ liệu hỗ trợ phản hồi bằng AI, xuất tệp CSV và in/xuất PDF.
+- Kết quả vận hành thực tế: 50 nhóm thuộc 8 lớp học, tỷ lệ hoàn thành trung bình đạt 89% (tài khoản trải nghiệm tham khảo: Lớp 8, ID "test", mật khẩu "test").
+
+■ Một số dự án tiêu biểu của học sinh (Lớp 10A8 / Khối 10, đã ẩn danh)
+- Thiết bị phát hiện hướng còi xe cấp cứu cho người khiếm thính (ứng dụng TDOA, tương quan chéo theo tài liệu IEEE kết hợp mô hình AI phân loại âm thanh từ bộ dữ liệu UrbanSound8K)
+- Thiết bị sạc drone tận dụng luồng gió giữa các tòa nhà (nghiên cứu luồng khí và góc nghiêng cánh quạt kèm mô phỏng HTML)
+- "Chậu cây Ký ức": bảo vệ cây cổ thụ trong quá trình tái thiết đô thị (phân tích góc chiếu mặt trời, độ truyền qua Fresnel, mô phỏng Monte Carlo trên 1.000 hộ gia đình và phỏng vấn cư dân)
+
+■ Liên kết cuộc thi quốc tế: Cuộc thi Phác thảo Ý tưởng Công nghệ Thích hợp (Appropriate Technology Idea Sketch Competition)
+- Video giới thiệu cuộc thi (2 phút 24 giây): https://youtu.be/fY5vfw6-lEM ("2022 Appropriate Technology Idea Sketch Competition Introduction")
+- Tham khảo thông tin công khai của kỳ thi lần thứ 9 (năm 2024): dành cho học sinh THCS &amp; THPT trong và ngoài nước (nhóm 2–5 học sinh); có cố vấn từ chuyên gia thực địa trong các lĩnh vực nước sạch, năng lượng, giáo dục, nông nghiệp... cùng hội thảo trực tuyến trước vòng thuyết trình chung kết và trao giải.
+- Các nhóm học sinh của từng trường sẽ phát triển dự án riêng nhưng thường xuyên chia sẻ và phản hồi lẫn nhau để hoàn thiện ý tưởng trước khi thuyết trình cuối khóa và tham gia cuộc thi. (Lịch trình và thể lệ chính thức của kỳ tới sẽ được xác nhận sau.)
+
+■ Kế hoạch công tác tại Việt Nam
+- Từ ngày 04 đến ngày 11 tháng 01 năm 2027, tôi có chuyến thăm Việt Nam (TP. Hồ Chí Minh và Nha Trang). Nếu thuận tiện, tôi rất mong có cơ hội trao đổi thêm qua email, gọi điện trực tuyến ngắn hoặc đến thăm trực tiếp Quý trường trong khoảng thời gian này.
+
+■ Giới thiệu về Trường THPT Daewon (Seoul, Hàn Quốc)
+- Thành lập năm 1978 tại Seoul và trực thuộc Quỹ Giáo dục Daewon (đơn vị quản lý Trường THPT Chuyên Ngoại ngữ Daewon và Trường THCS Quốc tế Daewon), Trường THPT Daewon là ngôi trường tư thục danh tiếng với gần 50 năm truyền thống và hơn 34.000 cựu học sinh.
+- Nhà trường được Sở Giáo dục Thủ đô Seoul chính thức công nhận là Trường Tiên phong về Trí tuệ Nhân tạo (AI), Trường Mô hình về Năng lực Dữ liệu AI, Trường Chuyên biệt Chương trình Phần mềm (SW) và Cơ sở Giáo dục Năng khiếu Khoa học.
+- Với thế mạnh nổi bật về STEM, lập trình và nghiên cứu khoa học ứng dụng, học sinh Trường THPT Daewon luôn sẵn sàng đồng hành cùng học sinh Quý trường trong các dự án nghiên cứu hợp tác quốc tế chất lượng cao.
+
+Nếu Quý trường quan tâm đến đề xuất hợp tác này, tôi rất hân hạnh được gửi bản đề cương chương trình tóm tắt (1 trang) và kế hoạch chi tiết. Rất mong nhận được phản hồi từ Quý Thầy Cô.
+
+Trân trọng,
+
+Hyungjin Kim / Giáo viên Vật lý, Trường THPT Daewon / Ủy viên BCH Hội Công nghệ Thích hợp Hàn Quốc (ASAT) / +82-10-5595-9614 / darline2@snu.ac.kr</div>
+        </div>
+
+        <div class="ksummary">
+          <div class="ksummary-head"><span class="tag-soft teal-soft">국문 요약</span><strong>베트남어 초안 핵심 확인</strong></div>
+          <ul>
+            <li><strong>호칭·톤</strong> · 베트남 학교장(Ban Giám hiệu)과 자연과학과 교사(Tổ Khoa học Tự nhiên) 대상의 정중한 공식 비즈니스·학술 문체</li>
+            <li><strong>핵심 내용</strong> · 학교별 여러 팀 운영 및 두 학교 간 상호 피드백·교사 지도(현지 교사 공동 피드백 환영), 자체 플랫폼(<code>inquiry2026</code> · 8개 반 50개 팀 89%), 1학년 8반 사례 3건, 적정기술 아이디어스케치대회 연계, 2027년 1월 4~11일 방문 안내</li>
+            <li><strong>학교 소개 반영</strong> · 서울 대원고등학교의 50년 전통(대원학원) 및 서울시교육청 지정 AI·SW·과학 영재교육기관 이력을 반영하고, 진행자 상세 약력은 05번 탭으로 분리</li>
+            <li><strong>활용 팁</strong> · 영문 초안(DRAFT 3)과 함께 발송하거나, 공립고·한국어 채택교에는 베트남어 초안을 본문 상단에 배치하면 열람률과 회신율이 높아집니다.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ 02 운영 사례 ============ -->
+  <section class="section" id="platform" aria-labelledby="h-platform">
+    <div class="sec-head">
+      <span class="sec-num">02</span>
+      <h2 class="sec-title" id="h-platform">운영 사례 &amp; 자체 플랫폼 안내</h2>
+      <p class="sec-desc">실시간 화상 수업 부담 없이, 두 학교의 정규 일정을 지키며 실제 수업에서 검증한 운영 사례와 플랫폼 구조입니다.</p>
+    </div>
+
+    <div class="card">
+      <div class="format-banner">
+        <span class="format-tag">운영 형태</span>
+        <div class="format-body">
+          <strong>비실시간 과제 수행 및 피드백형 온라인 수업</strong>
+          <p>학생 팀이 온라인 워크시트에 과제를 작성·제출하면 교사가 주간 단위로 피드백을 남깁니다. 시차와 정규 학사 일정 충돌을 최소화할 수 있습니다.</p>
+        </div>
+      </div>
+
+      <div class="link-box">
+        <div class="link-main">
+          <div class="field-label">플랫폼 · 참고 체험</div>
+          <a class="url-link" href="https://ku9545.github.io/inquiry2026" target="_blank" rel="noopener noreferrer">https://ku9545.github.io/inquiry2026</a>
+          <p class="hint">참고 체험: <strong>8반</strong> · 아이디 <code>test</code> / 비밀번호 <code>test</code></p>
+        </div>
+        <button type="button" class="copy-btn" data-copy-url="https://ku9545.github.io/inquiry2026"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-link"></use></svg>주소 복사</button>
+      </div>
+
+      <div class="metrics" aria-label="운영 지표">
+        <div class="metric"><span class="metric-val">8개 반</span><span class="metric-lab">참여 학급</span></div>
+        <div class="metric"><span class="metric-val">50개 팀</span><span class="metric-lab">운영 중인 탐구 팀</span></div>
+        <div class="metric"><span class="metric-val">89%</span><span class="metric-lab">평균 진행률 (8개 반 50개 팀)</span></div>
+        <div class="metric"><span class="metric-val">10단계</span><span class="metric-lab">탐구 워크시트</span></div>
+      </div>
+
+      <h3 class="sub-h">10단계 탐구 워크시트 흐름</h3>
+      <div class="flow" aria-label="워크시트 탭 순서">
+        <span class="flow-step"><b>0</b> 팀</span>
+        <span class="flow-arrow" aria-hidden="true">→</span>
+        <span class="flow-step">이번 주 한 일</span>
+        <span class="flow-arrow" aria-hidden="true">→</span>
+        <span class="flow-step"><b>1</b> 왜?</span>
+        <span class="flow-arrow" aria-hidden="true">→</span>
+        <span class="flow-step"><b>2</b> 선행탐색</span>
+        <span class="flow-arrow" aria-hidden="true">→</span>
+        <span class="flow-step"><b>3</b> 문제정의</span>
+        <span class="flow-arrow" aria-hidden="true">→</span>
+        <span class="flow-step"><b>3-1</b> 알아야 할 지식</span>
+        <span class="flow-arrow" aria-hidden="true">→</span>
+        <span class="flow-step"><b>4</b> 아이디어</span>
+        <span class="flow-arrow" aria-hidden="true">→</span>
+        <span class="flow-step"><b>5</b> 검증</span>
+        <span class="flow-arrow" aria-hidden="true">→</span>
+        <span class="flow-step"><b>5+</b> 시뮬레이션</span>
+        <span class="flow-arrow" aria-hidden="true">→</span>
+        <span class="flow-step"><b>6</b> 사용자 피드백</span>
+      </div>
+
+      <h3 class="sub-h">플랫폼 기능</h3>
+      <ul class="caps">
+        <li class="cap"><span class="cap-ico" aria-hidden="true">✓</span>팀원 공동 작성 · 자동 저장</li>
+        <li class="cap"><span class="cap-ico" aria-hidden="true">✓</span>주간 제출</li>
+        <li class="cap"><span class="cap-ico" aria-hidden="true">✓</span>첨부 자료 (사진 · 문서 · PDF · PPT)</li>
+        <li class="cap"><span class="cap-ico" aria-hidden="true">✓</span>교사용 대시보드</li>
+        <li class="cap"><span class="cap-ico" aria-hidden="true">✓</span>AI 피드백용 내보내기 &amp; 피드백 붙여 넣기</li>
+        <li class="cap"><span class="cap-ico" aria-hidden="true">✓</span>제출 현황 CSV</li>
+        <li class="cap"><span class="cap-ico" aria-hidden="true">✓</span>인쇄 · PDF 출력</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ 03 1학년 8반 탐구활동 사례 (요약 + 2팀 스토리·시뮬레이션) ============ -->
+  <section class="section" id="cases" aria-labelledby="h-cases">
+    <div class="sec-head">
+      <span class="sec-num">03</span>
+      <h2 class="sec-title" id="h-cases">1학년 8반 탐구활동 사례 <span class="tag-soft">익명화</span></h2>
+      <p class="sec-desc">1학년 8반 7개 팀 요약과 대표 2개 팀(<strong>슈뢰딩거의 고양이들 · 솔브에이아이</strong>)의 상세 탐구 스토리 및 인터랙티브 시뮬레이션을 이 탭 안에서 바로 확인하실 수 있습니다.</p>
+    </div>
+
+    <div class="sub-tabs" role="tablist" aria-label="1학년 8반 탐구활동 보기 전환">
+      <button type="button" class="sub-tab active" role="tab" data-sub="cases-overview" aria-selected="true">전체 7개 팀 요약 <span class="pill-mini">7팀</span></button>
+      <button type="button" class="sub-tab" role="tab" data-sub="cases-schrodinger" aria-selected="false">슈뢰딩거의 고양이들 <span class="pill-mini">스토리·시뮬레이션</span></button>
+      <button type="button" class="sub-tab" role="tab" data-sub="cases-solveai" aria-selected="false">솔브에이아이 <span class="pill-mini">스토리·시뮬레이션</span></button>
+    </div>
+
+    <!-- Sub-panel 1: Overview of 7 teams -->
+    <div class="sub-panel active" id="cases-overview">
+      <div class="teacher-bar">
+        <p>교사용 대시보드에서 1학년 8반 전체 팀의 실시간 진행 현황과 원본 워크시트를 직접 확인하실 수 있습니다.</p>
+        <a class="action-btn primary" href="https://ku9545.github.io/inquiry2026/teacher" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-link"></use></svg>교사용 대시보드 바로가기</a>
+      </div>
+
+      <div class="case-grid">
+        <article class="case-card">
+          <div class="case-top"><span class="case-team">슈뢰딩거의고양이들</span><span class="case-progress">100%</span></div>
+          <h3 class="case-title">학생용 하중 분산 책가방</h3>
+          <p class="case-desc">압력(P=F/A)·토크·운동량·압통 역치 + 아두이노 FSR·Phyphox 실험 + 물리 시뮬레이터</p>
+          <div class="bar" aria-hidden="true"><span style="width:100%"></span></div>
+          <button type="button" class="case-jump-btn" data-jump-sub="cases-schrodinger">스토리·시뮬레이션 열기 →</button>
+        </article>
+
+        <article class="case-card">
+          <div class="case-top"><span class="case-team">솔브에이아이</span><span class="case-progress">100%</span></div>
+          <h3 class="case-title">AI 맞춤형 인출 학습·복습 타이밍 시스템</h3>
+          <p class="case-desc">로디거/비요크 인지과학 연구 + 퀴즈·간격반복 망각곡선 HTML 시뮬레이션</p>
+          <div class="bar" aria-hidden="true"><span style="width:100%"></span></div>
+          <button type="button" class="case-jump-btn" data-jump-sub="cases-solveai">스토리·시뮬레이션 열기 →</button>
+        </article>
+
+        <article class="case-card">
+          <div class="case-top"><span class="case-team">D R&amp;D</span><span class="case-progress">83%</span></div>
+          <h3 class="case-title">드론 건물풍 충전</h3>
+          <p class="case-desc">건물 사이/옥상 기류·날개 피치각 연구(<em>Nature Communications</em> 2024 등) + HTML 시뮬레이션</p>
+          <div class="bar" aria-hidden="true"><span style="width:83%"></span></div>
+        </article>
+
+        <article class="case-card">
+          <div class="case-top"><span class="case-team">DST</span><span class="case-progress">100%</span></div>
+          <h3 class="case-title">우산 물기 자동 제거 보관함</h3>
+          <p class="case-desc">안전보건공단 자료·흡수/증발 원리 + Python 건조 시뮬레이션</p>
+          <div class="bar" aria-hidden="true"><span style="width:100%"></span></div>
+        </article>
+
+        <article class="case-card">
+          <div class="case-top"><span class="case-team">기억화분</span><span class="case-progress">96%</span></div>
+          <h3 class="case-title">뿌리 화분</h3>
+          <p class="case-desc">도시화·재개발 문제 + 태양 고도·프레넬 투과율·1,000가구 몬테카를로 시뮬레이션 + 관리사무소/주민 인터뷰</p>
+          <div class="bar" aria-hidden="true"><span style="width:96%"></span></div>
+        </article>
+
+        <article class="case-card">
+          <div class="case-top"><span class="case-team">사이렌 아이</span><span class="case-progress">81%</span></div>
+          <h3 class="case-title">청각장애인용 긴급차량 사이렌 방향 감지기</h3>
+          <p class="case-desc">TDOA·상호상관(IEEE)·UrbanSound8K AI 모델 + HTML 시뮬레이터</p>
+          <div class="bar" aria-hidden="true"><span style="width:81%"></span></div>
+        </article>
+
+        <article class="case-card">
+          <div class="case-top"><span class="case-team">없음</span><span class="case-progress">100%</span></div>
+          <h3 class="case-title">청동기 유물 부식 방지</h3>
+          <p class="case-desc">가속 부식 실험(코팅·밀폐 비교) + Python 부식률 시뮬레이션</p>
+          <div class="bar" aria-hidden="true"><span style="width:100%"></span></div>
+        </article>
+      </div>
+    </div>
+
+    <!-- Sub-panel 2: 슈뢰딩거의 고양이들 -->
+    <div class="sub-panel" id="cases-schrodinger">
+
+    <div class="team-hero">
+      <div class="team-hero-left">
+        <span class="team-kicker">1학년 8반 · 진행률 100% · 물리·생체역학·센서 융합</span>
+        <h3>슈뢰딩거의 고양이들 — 학생용 하중 분산 책가방 탐구 스토리</h3>
+        <p>"가방 무게를 줄일 수 없다면, 몸이 느끼는 압력과 토크를 물리학으로 줄여보자" — 압력(P=F/A)·토크(τ=rF)·운동량 분석 + 아두이노 FSR·Phyphox 실험 + 인터랙티브 물리 시뮬레이션</p>
+      </div>
+      <div class="team-hero-actions">
+        <a class="hero-ext-btn" href="https://ku9545.github.io/inquiry2026/teacher" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-link"></use></svg>교사 대시보드 원본</a>
+        <a class="hero-ext-btn" href="case-schrodinger-story.html" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-link"></use></svg>전체화면 스토리 열기</a>
+      </div>
+    </div>
+
+    <div class="story-flow">
+      <!-- Scene 1 -->
+      <article class="story-card">
+        <div class="story-head">
+          <span class="story-act">SCENE 01 · 문제 발견 (0 팀 · 1 왜?)</span>
+          <h4>매일 8~10kg의 책가방, 왜 같은 무게인데 어떤 가방은 유독 더 아플까?</h4>
+        </div>
+        <p class="story-text">시험 기간이 되면 고등학생의 책가방에는 교과서, 참고서, 태블릿, 필기구까지 합쳐 쉽게 <strong>8~10kg</strong>이 들어갑니다. 1학년 8반 <strong>슈뢰딩거의 고양이들</strong> 팀은 매일 등하교하며 겪는 어깨 통증과 허리 뻐근함에서 출발했습니다. 단순히 "짐을 덜 들고 다니자"는 현실적이지 않은 해법 대신, <strong>"가방 총 무게가 그대로여도 어깨와 척추에 가해지는 물리적 부담을 구조 설계로 획기적으로 낮출 수 있을까?"</strong>라는 탐구 질문을 세웠습니다.</p>
+      </article>
+
+      <!-- Scene 2 -->
+      <article class="story-card">
+        <div class="story-head">
+          <span class="story-act">SCENE 02 · 물리학으로 해부하기 (2 선행탐색 · 3 문제정의 · 3-1 지식)</span>
+          <h4>통증의 원인을 4가지 물리 개념(압력 · 압통 역치 · 토크 · 충격량)으로 번역하다</h4>
+        </div>
+        <div class="concept-grid">
+          <div class="concept-item">
+            <span class="concept-tag">① 압력 (P = F / A)</span>
+            <p>어깨끈이 좁으면(3.5cm) 같은 하중이라도 접촉 면적(A)이 작아 국소 압력이 치솟습니다. 끈 너비를 7.0cm로 넓히고 허리·가슴 스트랩으로 힘(F)을 분산하면 어깨 압력을 절반 이하로 줄일 수 있습니다.</p>
+          </div>
+          <div class="concept-item">
+            <span class="concept-tag">② 압통 역치 (PPT)</span>
+            <p>어깨 승모근이 통증을 느끼기 시작하는 임계 압력(Pain Pressure Threshold, 약 5.5 kPa 기준)을 공학적 합격선으로 설정해, 모든 설계안이 이 기준 아래에 들도록 목표를 수치화했습니다.</p>
+          </div>
+          <div class="concept-item">
+            <span class="concept-tag">③ 회전 토크 (τ = r × F)</span>
+            <p>무거운 책이 가방 바깥쪽에 쏠리면 척추로부터 무게중심 거리(r)가 18cm까지 멀어져 몸을 뒤로 당기는 회전 모멘트가 커집니다. 등판 밀착 수납으로 r을 9cm로 줄이면 허리 부담이 절반이 됩니다.</p>
+          </div>
+          <div class="concept-item">
+            <span class="concept-tag">④ 운동량·충격량 (I = Δp)</span>
+            <p>평지 보행이나 계단을 오를 때 가방이 상하로 출렁이면 정적 무게의 1.25~1.55배에 달하는 동적 충격 하중이 어깨를 때립니다. 가슴·허리 밀착 고정은 이 동적 증폭을 억제합니다.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Scene 3 -->
+      <article class="story-card">
+        <div class="story-head">
+          <span class="story-act">SCENE 03 · 설계와 실제 센서 검증 (4 아이디어 · 5 검증)</span>
+          <h4>아두이노 FSR 압력센서 &amp; Phyphox 가속도계로 직접 측정해 입증하다</h4>
+        </div>
+        <div class="exp-grid">
+          <div class="exp-box">
+            <strong>설계 프로토타입 핵심 3요소</strong>
+            <ul class="proc-list">
+              <li>넓은 쿠션 어깨끈(7cm급)으로 접촉 면적 A 확대</li>
+              <li>탈부착형 가슴 스트랩 + 허리 벨트로 어깨 하중의 35~45%를 골반으로 분산</li>
+              <li>내부 수납 칸막이 재배치(무거운 책 등판 밀착)로 무게중심 거리 r 단축</li>
+            </ul>
+          </div>
+          <div class="exp-box">
+            <strong>정량 검증 실험 방법</strong>
+            <ul class="proc-list">
+              <li><strong>Arduino + FSR 압력센서:</strong> 어깨끈 접촉면에 센서를 부착해 일반 가방 vs 분산 설계 착용 시 압력 저감률을 실측</li>
+              <li><strong>Phyphox 가속도 실험:</strong> 스마트폰을 가방에 고정하고 평지 보행·계단 이동 시 수직 가속도 피크(동적 충격 배율)를 비교 검증</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- Scene 4: Interactive Story Simulator -->
+      <article class="story-card sim-highlight">
+        <div class="story-head">
+          <span class="story-act">SCENE 04 · 스토리 기반 물리 시뮬레이션 (5+ 시뮬레이션)</span>
+          <h4>일반 가방 vs 하중 분산 설계 — 3가지 스토리 시나리오를 직접 비교해 보세요</h4>
+        </div>
+        <p class="story-text">아래 시나리오 버튼을 순서대로 누르거나 슬라이더를 직접 움직여 보세요. <strong>생체역학 측면 다이어그램</strong>(무게중심 거리, 어깨·허리 하중 분산 화살표)과 <strong>압력·토크 비교 그래프</strong>, 그리고 <strong>물리적 해석 코멘트</strong>가 실시간으로 바뀝니다.</p>
+
+        <div class="scenario-bar" role="group" aria-label="스토리 시나리오 프리셋">
+          <button type="button" class="scen-btn active" id="s-scen-a">시나리오 A · 시험기간 일반 가방 (위험)</button>
+          <button type="button" class="scen-btn" id="s-scen-b">시나리오 B · 등 밀착 수납만 적용 (주의)</button>
+          <button type="button" class="scen-btn" id="s-scen-c">시나리오 C · 슈뢰딩거 하중 분산 설계 (안정)</button>
+        </div>
+
+        <div class="sim-panel" id="schrodSim">
+          <div class="sim-layout">
+            <div class="sim-controls">
+              <div class="ctrl-row">
+                <label for="s-mass">책가방 총 무게 (kg) <span id="s-mass-v">10.0 kg</span></label>
+                <input type="range" id="s-mass" min="3" max="15" step="0.5" value="10">
+              </div>
+              <div class="ctrl-row">
+                <label for="s-width">어깨끈 너비 (cm) <span id="s-width-v">3.5 cm</span></label>
+                <input type="range" id="s-width" min="3" max="10" step="0.5" value="3.5">
+              </div>
+              <div class="ctrl-row">
+                <label for="s-belt">허리·가슴 스트랩 분산율 (%) <span id="s-belt-v">0 %</span></label>
+                <input type="range" id="s-belt" min="0" max="50" step="5" value="0">
+              </div>
+              <div class="ctrl-row">
+                <label for="s-dist">무게중심 거리 r (cm) <span id="s-dist-v">18 cm</span></label>
+                <input type="range" id="s-dist" min="6" max="22" step="1" value="18">
+              </div>
+              <div class="ctrl-row">
+                <label for="s-gait">이동 상태 (Phyphox 동적 충격 반영) <span id="s-gait-v">계단 (1.45x)</span></label>
+                <select id="s-gait" class="sim-select">
+                  <option value="1.0">정지 상태 (1.00x)</option>
+                  <option value="1.25">평지 보행 (1.25x)</option>
+                  <option value="1.45" selected>계단 오르기 (1.45x)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="sim-output">
+              <div class="sim-kpis">
+                <div class="sim-kpi" id="s-kpi-p"><span class="sim-kpi-lab">어깨 정적 압력 (P)</span><span class="sim-kpi-val" id="s-out-p">0.0 kPa</span></div>
+                <div class="sim-kpi" id="s-kpi-dp"><span class="sim-kpi-lab">보행 동적 충격 압력</span><span class="sim-kpi-val" id="s-out-dp">0.0 kPa</span></div>
+                <div class="sim-kpi" id="s-kpi-t"><span class="sim-kpi-lab">척추 회전 토크 (τ)</span><span class="sim-kpi-val" id="s-out-t">0.0 N·m</span></div>
+              </div>
+              <div class="dual-canvas">
+                <canvas class="sim-canvas" id="s-diagram" width="270" height="220" aria-label="학생 측면 책가방 하중 분산 생체역학 다이어그램"></canvas>
+                <canvas class="sim-canvas" id="s-canvas" width="330" height="220" aria-label="일반 가방과 현재 설계의 압력 및 토크 비교 그래프"></canvas>
+              </div>
+              <div class="story-insight" id="s-insight"></div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Scene 5 -->
+      <article class="story-card">
+        <div class="story-head">
+          <span class="story-act">SCENE 05 · 사용자 피드백 &amp; 완성 (6 사용자 피드백)</span>
+          <h4>동료 학생 착용 테스트에서 찾은 마지막 개선 포인트</h4>
+        </div>
+        <p class="story-text">학급 친구들이 프로토타입을 직접 메고 계단을 오르내리며 체감 무게와 편의성을 평가했습니다. <em>"허리·가슴 스트랩을 채우니 어깨가 눌리는 느낌이 확 줄고 가방이 덜 출렁인다"</em>는 긍정 평가와 함께, <em>"교복을 입었을 때 스트랩이 늘어지면 불편하다"</em>는 실사용자 의견을 반영해 <strong>미사용 시 등판 안쪽으로 숨길 수 있는 수납형 스트랩 구조</strong>를 최종 개선안으로 도출했습니다.</p>
+      </article>
+    </div>
+
+    </div>
+
+    <!-- Sub-panel 3: 솔브에이아이 -->
+    <div class="sub-panel" id="cases-solveai">
+
+    <div class="team-hero">
+      <div class="team-hero-left">
+        <span class="team-kicker">1학년 8반 · 진행률 100% · 인지과학·AI 알고리즘 융합</span>
+        <h3>솔브에이아이 — AI 맞춤형 인출 학습 · 복습 타이밍 시스템 탐구 스토리</h3>
+        <p>"열심히 읽었는데 왜 시험장에서는 기억이 안 날까?" — 로디거·비요크 인지과학 연구 + 망각곡선 수리 모델 + 3문항 인출 퀴즈 &amp; 간격반복 시뮬레이션</p>
+      </div>
+      <div class="team-hero-actions">
+        <a class="hero-ext-btn" href="https://ku9545.github.io/inquiry2026/teacher" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-link"></use></svg>교사 대시보드 원본</a>
+        <a class="hero-ext-btn" href="case-solveai-story.html" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-link"></use></svg>전체화면 스토리 열기</a>
+      </div>
+    </div>
+
+    <div class="story-flow">
+      <!-- Scene 1 -->
+      <article class="story-card">
+        <div class="story-head">
+          <span class="story-act">SCENE 01 · 문제 발견 (0 팀 · 1 왜?)</span>
+          <h4>밤새 5번 읽은 교과서, 시험이 끝나면 왜 1주일 만에 백지가 될까?</h4>
+        </div>
+        <p class="story-text">1학년 8반 <strong>솔브에이아이</strong> 팀은 학생 대다수가 사용하는 '교과서·필기 반복 읽기(재독)' 방식의 한계에 주목했습니다. 눈으로 여러 번 읽으면 내용을 다 아는 것 같은 <strong>유창성 착각(Illusion of Competence)</strong>이 생기지만, 막상 시험장에서 스스로 꺼내 쓰려 하면 기억나지 않고 며칠 만에 급격히 망각됩니다. 팀은 <strong>"학생이 공부한 메모를 기반으로 스스로 기억을 꺼내 보는 인출 퀴즈를 만들고, 개인별 망각 속도에 맞춰 최적의 복습 날짜를 계산해 줄 수 있을까?"</strong>라는 질문으로 탐구를 시작했습니다.</p>
+      </article>
+
+      <!-- Scene 2 -->
+      <article class="story-card">
+        <div class="story-head">
+          <span class="story-act">SCENE 02 · 인지과학 원리 탐구 (2 선행탐색 · 3 문제정의 · 3-1 지식)</span>
+          <h4>로디거·비요크의 인지심리학 연구를 수학적 복습 알고리즘으로 설계하다</h4>
+        </div>
+        <div class="concept-grid">
+          <div class="concept-item">
+            <span class="concept-tag">① 시험 효과 (Roediger)</span>
+            <p>단순 재독보다 책을 덮고 기억을 인출(Retrieval)하는 과정에서 장기기억 신경 경로가 훨씬 강하게 강화됩니다.</p>
+          </div>
+          <div class="concept-item">
+            <span class="concept-tag">② 바람직한 어려움 (Bjork)</span>
+            <p>방금 배운 내용을 곧바로 복습할 때보다, <strong>잊기 직전(기억률 75~85% 구간)</strong>에 약간의 노력을 들여 인출할 때 학습 효과가 극대화됩니다.</p>
+          </div>
+          <div class="concept-item">
+            <span class="concept-tag">③ 지수 망각 모델 R(t)</span>
+            <p>시간 t 경과 후 기억 유지율을 <code>R(t) = e<sup>-t/S</sup></code>로 모델링합니다. 여기서 S(기억 안정도)는 인출에 성공할 때마다 배수로 커집니다.</p>
+          </div>
+          <div class="concept-item">
+            <span class="concept-tag">④ 개인화 난이도 보정</span>
+            <p>학습자의 정오답과 체감 난이도(쉬움·보통·어려움)를 반영해, 헷갈리는 개념은 더 자주, 확실한 개념은 더 긴 간격으로 복습 시점을 자동 조절합니다.</p>
+          </div>
+        </div>
+      </article>
+
+      <!-- Scene 3 -->
+      <article class="story-card">
+        <div class="story-head">
+          <span class="story-act">SCENE 03 · 시스템 구조 &amp; 비교 검증 (4 아이디어 · 5 검증)</span>
+          <h4>학습 메모 입력 → AI 인출 퀴즈 생성 → 30일 복습 타이밍 자동 계산</h4>
+        </div>
+        <div class="exp-grid">
+          <div class="exp-box">
+            <strong>시스템 작동 4단계 파이프라인</strong>
+            <ul class="proc-list">
+              <li><strong>1단계:</strong> 학생이 수업 요약 메모를 입력</li>
+              <li><strong>2단계:</strong> 핵심 개념을 빈칸·객관식 인출 퀴즈로 자동 변환</li>
+              <li><strong>3단계:</strong> 퀴즈 결과 + 체감 난이도로 기억 안정도(S) 갱신</li>
+              <li><strong>4단계:</strong> 목표 유지율(예: 80%) 도달 직전 날짜를 다음 복습일로 자동 알림</li>
+            </ul>
+          </div>
+          <div class="exp-box">
+            <strong>학습 전략별 30일 비교 검증</strong>
+            <ul class="proc-list">
+              <li><strong>단순 벼락치기:</strong> 30일 후 장기기억 유지율 10% 미만으로 급락</li>
+              <li><strong>단순 반복 재독:</strong> 인출 강화가 약해 잦은 복습에도 장기 유지 효율 저조</li>
+              <li><strong>AI 간격 인출:</strong> 30일 동안 단 4~5회 핵심 시점 복습만으로 80% 이상 유지</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- Scene 4: Interactive Forgetting Curve + 3-Question Retrieval Loop -->
+      <article class="story-card sim-highlight">
+        <div class="story-head">
+          <span class="story-act">SCENE 04 · 스토리 기반 망각곡선 &amp; 인출 퀴즈 시뮬레이션 (5+ 시뮬레이션)</span>
+          <h4>3가지 학습자 유형 비교 &amp; 3문항 인출 퀴즈로 다음 복습일 계산 체험하기</h4>
+        </div>
+        <p class="story-text">아래 <strong>학습자 스토리 시나리오</strong>를 눌러 벼락치기·단순 재독·AI 간격 인출의 30일 기억 곡선 차이를 비교해 보세요. 이어서 하단의 <strong>3문항 미니 인출 퀴즈</strong>를 직접 풀면 정오답에 따라 기억 안정도(S)와 다음 복습일이 실시간으로 계산됩니다.</p>
+
+        <div class="scenario-bar" role="group" aria-label="학습자 시나리오 프리셋">
+          <button type="button" class="scen-btn" id="a-scen-a">시나리오 A · 시험 전날 벼락치기</button>
+          <button type="button" class="scen-btn" id="a-scen-b">시나리오 B · 비효율적 단순 재독</button>
+          <button type="button" class="scen-btn active" id="a-scen-c">시나리오 C · 솔브에이아이 간격 인출 (권장)</button>
+        </div>
+
+        <div class="sim-panel" id="solveSim">
+          <div class="sim-layout">
+            <div class="sim-controls">
+              <div class="ctrl-row">
+                <label for="a-diff">과목 난이도 (망각 속도) <span id="a-diff-v">보통 (1.0x)</span></label>
+                <input type="range" id="a-diff" min="0.6" max="1.6" step="0.1" value="1.0">
+              </div>
+              <div class="ctrl-row">
+                <label for="a-target">목표 최소 기억 유지율 (%) <span id="a-target-v">80 %</span></label>
+                <input type="range" id="a-target" min="65" max="90" step="5" value="80">
+              </div>
+              <div class="ctrl-row">
+                <label for="a-boost">학습법별 기억 강화 계수 <span id="a-boost-v">2.3x (인출)</span></label>
+                <input type="range" id="a-boost" min="1.1" max="2.8" step="0.1" value="2.3">
+              </div>
+            </div>
+
+            <div class="sim-output">
+              <div class="sim-kpis">
+                <div class="sim-kpi ok"><span class="sim-kpi-lab">30일 후 유지율 (현재 전략)</span><span class="sim-kpi-val" id="a-out-sr">0%</span></div>
+                <div class="sim-kpi bad"><span class="sim-kpi-lab">30일 후 유지율 (복습 없음)</span><span class="sim-kpi-val" id="a-out-cr">0%</span></div>
+                <div class="sim-kpi"><span class="sim-kpi-lab">30일간 총 복습 횟수</span><span class="sim-kpi-val" id="a-out-cnt">0회</span></div>
+              </div>
+              <canvas class="sim-canvas" id="a-canvas" width="560" height="220" aria-label="복습 전략별 30일 기억 유지율 비교 그래프"></canvas>
+              <div class="sched-pills" id="a-schedule-pills"></div>
+              <div class="story-insight" id="a-insight"></div>
+            </div>
+          </div>
+
+          <!-- 3-Question Interactive Retrieval Practice Loop -->
+          <div class="quiz-box" id="solveQuizBox">
+            <div class="quiz-top">
+              <span class="tag-soft teal-soft" id="q-step-badge">인출 퀴즈 1 / 3</span>
+              <span class="quiz-stability" id="q-stab-info">현재 기억 안정도 S = 3.0일</span>
+            </div>
+            <p class="quiz-q" id="q-title"></p>
+            <div class="quiz-opts" id="q-opts"></div>
+            <div class="quiz-res" id="q-res" aria-live="polite"></div>
+            <div class="quiz-nav">
+              <button type="button" class="copy-btn" id="q-prev">← 이전 문항</button>
+              <button type="button" class="copy-btn primary" id="q-next">다음 문항 →</button>
+              <button type="button" class="copy-btn" id="q-reset">퀴즈 초기화</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Scene 5 -->
+      <article class="story-card">
+        <div class="story-head">
+          <span class="story-act">SCENE 05 · 사용자 피드백 &amp; 고도화 (6 사용자 피드백)</span>
+          <h4>실제 시험 대비에 적용한 친구들의 반응과 다음 버전 목표</h4>
+        </div>
+        <p class="story-text">학급 동료 학생들이 실제 시험 공부에 프로토타입을 사용해 본 뒤, <em>"직접 퀴즈를 풀다 보니 내가 아는 것과 착각했던 개념이 확실히 구분된다"</em>, <em>"다음 복습 날짜가 그래프로 보이니 시험 계획 세우기가 훨씬 수월하다"</em>는 피드백을 남겼습니다. 이를 바탕으로 향후에는 과목 특성(암기형 사회·영단어 vs 이해형 물리·수학)에 따라 망각 가중치를 자동 조정하는 기능을 확장할 계획입니다.</p>
+      </article>
+    </div>
+
+    </div>
+  </section>
+
+  <!-- ============ 04 국제대회 ============ -->
+  <section class="section" id="competition" aria-labelledby="h-competition">
+    <div class="sec-head">
+      <span class="sec-num">04</span>
+      <h2 class="sec-title" id="h-competition">적정기술 국제아이디어스케치대회 자료</h2>
+      <p class="sec-desc">2016년부터 운영해 온 대회입니다. 공동 수업의 결과물을 국제대회 출품으로 연계합니다.</p>
+    </div>
+
+    <div class="card">
+      <div class="video-row">
+        <span class="video-play" aria-hidden="true">▶</span>
+        <div class="video-info">
+          <div class="field-label">대회 소개 영상</div>
+          <a class="video-link" href="https://youtu.be/fY5vfw6-lEM" target="_blank" rel="noopener noreferrer">2022 적정기술아이디어스케치대회 소개</a>
+          <p class="hint"><span class="mono-url">https://youtu.be/fY5vfw6-lEM</span> · 2분 24초 · 채널 <strong>H-Gene Kim</strong></p>
+        </div>
+        <button type="button" class="copy-btn" data-copy-url="https://youtu.be/fY5vfw6-lEM"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-link"></use></svg>링크 복사</button>
+      </div>
+
+      <h3 class="sub-h">2024년 제9회 대회 운영 참고(공개 자료 기준)</h3>
+      <dl class="kv">
+        <div class="kv-row"><dt>대상</dt><dd>국내외 중고등학생(2~5인 팀)</dd></div>
+        <div class="kv-row"><dt>특징</dt><dd>학교·국가 구분 없이 연합 팀 자유 구성 가능</dd></div>
+        <div class="kv-row"><dt>운영</dt><dd>물·에너지·교육·농축산 등 현장 전문가 멘토링 + 온라인 병행 워크숍 → 최종 발표·시상</dd></div>
+      </dl>
+      <p class="note-line">※ 차기 회차 정확한 일정·참가 요강은 추후 확인 필요</p>
+    </div>
+  </section>
+
+  <!-- ============ 05 협력학교 운영 교사 약력 ============ -->
+  <section class="section" id="profile" aria-labelledby="h-profile">
+    <div class="sec-head">
+      <span class="sec-num">05</span>
+      <h2 class="sec-title" id="h-profile">협력학교 운영 교사 약력</h2>
+      <p class="sec-desc">국문·영문·베트남어 모두 원터치로 복사하여 제안서나 메일에 바로 붙여넣을 수 있습니다.</p>
+    </div>
+
+    <div class="grid-3">
+      <div class="card profile-card">
+        <div class="card-head">
+          <h3 class="card-title">국문 약력</h3>
+          <button type="button" class="copy-btn" data-copy="#profile-ko"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg>약력 복사</button>
+        </div>
+        <div class="bio" id="profile-ko">김형진 (Hyungjin Kim)
+서울 대원고등학교 과학(물리) 교사
+
+● 현직
+- 서울 대원고등학교 과학(물리) 교사
+- AI 선도교사 (AIEDAP 마스터교원)
+- 적정기술학회(ASAT) 이사
+
+● 학력
+- 서울대학교 물리교육 학사
+- 서울대학교 과학교육 박사
+- 고려대학교 물리학 학사
+- 고려대학교 물리학 석사(복잡계 및 생물물리)
+
+● 경력·활동
+- 적정기술 아이디어스케치대회 운영 (2016~)
+- 전) 국회 과학기술정보통신위원회 정책비서
+- 전) 동아사이언스 객원연구원
+
+● 저술
+- 〈적정기술의 이해〉
+- 〈빅히스토리〉
+- 〈뛰고보니 과학이네〉
+- 그 외 적정기술·빅히스토리 관련 저서 및 논문 다수
+
+● 연락처
+010-5595-9614 / darline2@snu.ac.kr</div>
+      </div>
+
+      <div class="card profile-card">
+        <div class="card-head">
+          <h3 class="card-title">English Profile</h3>
+          <button type="button" class="copy-btn" data-copy="#profile-en"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg>약력 복사</button>
+        </div>
+        <div class="bio" id="profile-en" lang="en">Hyungjin Kim
+Physics Teacher, Daewon High School, Seoul, Korea
+
+CURRENT
+- Physics Teacher, Daewon High School, Seoul
+- AI Lead Teacher (AIEDAP Master Teacher)
+- Board Member, Appropriate Technology Society of Korea (ASAT)
+
+EDUCATION
+- B.S. in Physics Education, Seoul National University
+- Ph.D. in Science Education, Seoul National University
+- B.S. in Physics, Korea University
+- M.S. in Physics (Complex Systems &amp; Biophysics), Korea University
+
+EXPERIENCE &amp; ACTIVITIES
+- Organizer, Appropriate Technology Idea Sketch Competition (since 2016)
+- Former Policy Secretary, Science, ICT, Broadcasting and Communications Committee, National Assembly of Korea
+- Former Visiting Researcher, Dong-A Science
+
+PUBLICATIONS
+- "Understanding Appropriate Technology" (적정기술의 이해)
+- "Big History" (빅히스토리)
+- "Running into Science" (뛰고보니 과학이네)
+- Numerous other books and papers on appropriate technology and big history
+
+CONTACT
++82-10-5595-9614 / darline2@snu.ac.kr</div>
+      </div>
+
+      <div class="card profile-card" style="grid-column: 1 / -1;">
+        <div class="card-head">
+          <h3 class="card-title">Lý lịch tiếng Việt (베트남어 약력)</h3>
+          <button type="button" class="copy-btn" data-copy="#profile-vi"><svg class="ico" aria-hidden="true" focusable="false"><use href="#i-copy"></use></svg>약력 복사</button>
+        </div>
+        <div class="bio" id="profile-vi" lang="vi">Hyungjin Kim
+Giáo viên Vật lý, Trường THPT Daewon, Seoul, Hàn Quốc
+
+CHỨC VỤ HIỆN TẠI
+- Giáo viên Vật lý, Trường THPT Daewon, Seoul
+- Giáo viên tiên phong về AI (AIEDAP Master Teacher)
+- Ủy viên Ban Chấp hành, Hội Công nghệ Thích hợp Hàn Quốc (ASAT)
+
+HỌC VẤN
+- Cử nhân Sư phạm Vật lý, Đại học Quốc gia Seoul (SNU)
+- Tiến sĩ Giáo dục Khoa học, Đại học Quốc gia Seoul (SNU)
+- Cử nhân Vật lý, Đại học Korea
+- Thạc sĩ Vật lý (Hệ phức hợp và Lý sinh), Đại học Korea
+
+KINH NGHIỆM &amp; HOẠT ĐỘNG
+- Ban Tổ chức, Cuộc thi Phác thảo Ý tưởng Công nghệ Thích hợp Quốc tế (từ năm 2016)
+- Nguyên Thư ký Chính sách, Ủy ban Khoa học, Công nghệ, Thông tin và Truyền thông, Quốc hội Hàn Quốc
+- Nguyên Nghiên cứu viên khách mời, Dong-A Science
+
+CÔNG TRÌNH &amp; SÁCH ĐÃ XUẤT BẢN
+- "Hiểu về Công nghệ Thích hợp" (적정기술의 이해)
+- "Lịch sử Lớn" (빅히스토리)
+- "Chạy một vòng hóa ra là Khoa học" (뛰고보니 과학이네)
+- Cùng nhiều sách và bài báo nghiên cứu khác về công nghệ thích hợp và lịch sử lớn
+
+LIÊN HỆ
++82-10-5595-9614 / darline2@snu.ac.kr</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 06 베트남 학교 ============ -->
+  <section class="section" id="schools" aria-labelledby="h-schools">
+    <div class="sec-head">
+      <span class="sec-num">06</span>
+      <h2 class="sec-title" id="h-schools">베트남 추천 학교 가이드</h2>
+      <p class="sec-desc">과학 국제협력수업 목적에 맞춰 <strong>한국어 채택 명문고</strong>, <strong>최상위 과학·STEM 영재고</strong>, <strong>나트랑 지역 명문고</strong>와 <strong>공식 연계 창구</strong>의 특징·지도·사진 바로보기를 정리했습니다.</p>
+    </div>
+
+    <!-- Group A -->
+    <div class="school-group">
+      <h3 class="group-title"><span class="group-index" aria-hidden="true">A</span>호찌민시 · 한국어 채택 명문고 <span class="tag-soft teal-soft">한국어·문화 친밀도 높음</span></h3>
+      <div class="school-list">
+
+        <!-- School A1: Le Quy Don HCMC -->
+        <article class="school-card">
+          <div class="school-visual theme-heritage">
+            <svg class="bg-art" viewBox="0 0 180 120" fill="none" aria-hidden="true"><path d="M10 110V52L90 16L170 52V110H10Z" stroke="white" stroke-width="4"/><path d="M35 110V62H60V110M77 110V62H103V110M120 110V62H145V110" stroke="white" stroke-width="3"/><circle cx="90" cy="40" r="8" stroke="white" stroke-width="3"/></svg>
+            <div class="school-visual-top">
+              <span class="school-region">호찌민시 · 구 3군 중심부</span>
+              <a class="photo-pill" href="https://www.google.com/search?tbm=isch&q=THPT+L%C3%AA+Qu%C3%BD+%C4%90%C3%B4n+TP+HCM" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-cam"></use></svg>실제 사진 보기</a>
+            </div>
+            <div class="school-visual-title">
+              <h4 class="school-name">레뀌돈고등학교</h4>
+              <p class="school-subname">THPT Lê Quý Đôn · Ho Chi Minh City</p>
+            </div>
+          </div>
+          <div class="school-body">
+            <div class="school-tags">
+              <span class="school-tag accent">공식 한국어 채택교</span>
+              <span class="school-tag">150년 역사 전통 명문</span>
+              <span class="school-tag">도심 공립고</span>
+            </div>
+            <p class="school-desc">호찌민시에서 가장 오래된 150년 역사의 명문 공립 고등학교이자 공식 한국어 채택교로, 명문성과 한국어 접근성을 모두 갖춘 최적의 후보입니다.</p>
+            <div class="school-details">
+              <div class="school-detail-row"><strong>핵심 강점</strong> 역사적 위상과 높은 학업 수준을 갖춘 도심 명문고로, 교내 한국어 교육 과정을 운영해 언어 장벽을 낮춘 교류에 유리합니다.</div>
+              <div class="school-detail-row"><strong>추천 협력</strong> 한국어·영어 병행 융합형 과학·문화 교류 및 도시 문제 해결(적정기술) 공동 탐구 프로젝트.</div>
+            </div>
+            <div class="map-box">
+              <iframe class="map-frame" title="레뀌돈고등학교 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=110+Nguy%E1%BB%85n+Th%E1%BB%8B+Minh+Khai,+Xu%C3%A2n+H%C3%B2a,+H%E1%BB%93+Ch%C3%AD+Minh&hl=ko&z=15&output=embed"></iframe>
+              <div class="map-bar">
+                <span class="map-addr">110 Nguyễn Thị Minh Khai, Xuân Hòa, Hồ Chí Minh (구 3군)</span>
+                <div class="map-links">
+                  <a class="mini-link" href="https://www.google.com/maps/search/?api=1&query=THPT+L%C3%AA+Qu%C3%BD+%C4%90%C3%B4n+110+Nguy%E1%BB%85n+Th%E1%BB%8B+Minh+Khai+Ho+Chi+Minh" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-map"></use></svg>큰 지도</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- School A2: Thu Duc High School -->
+        <article class="school-card">
+          <div class="school-visual theme-heritage">
+            <svg class="bg-art" viewBox="0 0 180 120" fill="none" aria-hidden="true"><rect x="18" y="34" width="144" height="76" rx="6" stroke="white" stroke-width="4"/><path d="M18 58H162M54 34V110M90 34V110M126 34V110" stroke="white" stroke-width="3"/><path d="M55 34L90 12L125 34" stroke="white" stroke-width="3"/></svg>
+            <div class="school-visual-top">
+              <span class="school-region">호찌민시 · 투득시</span>
+              <a class="photo-pill" href="https://www.google.com/search?tbm=isch&q=Thu+Duc+High+School+Ho+Chi+Minh" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-cam"></use></svg>실제 사진 보기</a>
+            </div>
+            <div class="school-visual-title">
+              <h4 class="school-name">투득고등학교</h4>
+              <p class="school-subname">THPT Thủ Đức · Thu Duc High School</p>
+            </div>
+          </div>
+          <div class="school-body">
+            <div class="school-tags">
+              <span class="school-tag accent">한국어 제2외국어</span>
+              <span class="school-tag">한국 교류 이력 풍부</span>
+              <span class="school-tag">투득 대표 공립고</span>
+            </div>
+            <p class="school-desc">호찌민시 투득 지역을 대표하는 공립 고등학교로, 오래전부터 한국어를 제2외국어로 채택하여 운영해 온 학교입니다.</p>
+            <div class="school-details">
+              <div class="school-detail-row"><strong>핵심 강점</strong> 한국 대학생 교육봉사 및 한국어 관련 교류 프로그램을 활발히 유치해 온 이력이 있어 국제협력수업에 우호적일 가능성이 높습니다.</div>
+              <div class="school-detail-row"><strong>추천 협력</strong> 과학 실험 주제를 바탕으로 한국어와 영어를 병행하는 학생 주도 팀 프로젝트 수업.</div>
+            </div>
+            <div class="map-box">
+              <iframe class="map-frame" title="투득고등학교 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Thu+Duc+High+School,+Ho+Chi+Minh+City,+Vietnam&hl=ko&z=15&output=embed"></iframe>
+              <div class="map-bar">
+                <span class="map-addr">166/24 Đặng Văn Bi, Bình Thọ, Thủ Đức, Hồ Chí Minh</span>
+                <div class="map-links">
+                  <a class="mini-link" href="https://www.google.com/maps/search/?api=1&query=Thu+Duc+High+School+Ho+Chi+Minh+City" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-map"></use></svg>큰 지도</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- Group B -->
+    <div class="school-group">
+      <h3 class="group-title"><span class="group-index" aria-hidden="true">B</span>호찌민시 · 최상위 과학·STEM 영재고 <span class="tag-soft">영어 기반 심화 탐구 추천</span></h3>
+      <div class="school-list">
+
+        <!-- School B1: Tran Dai Nghia An Khanh -->
+        <article class="school-card">
+          <div class="school-visual theme-stem">
+            <svg class="bg-art" viewBox="0 0 180 120" fill="none" aria-hidden="true"><circle cx="90" cy="60" r="36" stroke="white" stroke-width="3"/><ellipse cx="90" cy="60" rx="64" ry="22" transform="rotate(-24 90 60)" stroke="white" stroke-width="3"/><ellipse cx="90" cy="60" rx="64" ry="22" transform="rotate(24 90 60)" stroke="white" stroke-width="3"/><circle cx="90" cy="60" r="7" fill="white"/></svg>
+            <div class="school-visual-top">
+              <span class="school-region">호찌민시 · 안칸 캠퍼스</span>
+              <a class="photo-pill" href="https://www.google.com/search?tbm=isch&q=Tran+Dai+Nghia+High+School+for+the+Gifted+An+Khanh" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-cam"></use></svg>실제 사진 보기</a>
+            </div>
+            <div class="school-visual-title">
+              <h4 class="school-name">쩐다이응이아 영재고 (안칸)</h4>
+              <p class="school-subname">Trần Đại Nghĩa High School For The Gifted</p>
+            </div>
+          </div>
+          <div class="school-body">
+            <div class="school-tags">
+              <span class="school-tag accent">2026.12 STEM실 개관</span>
+              <span class="school-tag">국제교류 최우수</span>
+              <span class="school-tag">영어 역량 최상위</span>
+            </div>
+            <p class="school-desc">호찌민시에서 국제 과학 교류와 영어 역량이 가장 뛰어난 영재고등학교로 꼽히며, 최신 STEM 교육 인프라를 갖추고 있습니다.</p>
+            <div class="school-details">
+              <div class="school-detail-row"><strong>교류 실적</strong> 2026년 12월 교내 STEM 실습 교육실 개관. 일본 사쿠라 사이언스, 호주 시드니대 온라인 화학 연계 수업, 싱가포르 중등학교 교류 등 활발.</div>
+              <div class="school-detail-row"><strong>추천 협력</strong> 온라인 실시간/비실시간 과학 실험 공유, 공동 탐구 논문 작성, 창업·적정기술 아이디어 교류.</div>
+            </div>
+            <div class="map-box">
+              <iframe class="map-frame" title="쩐다이응이아 영재고 안칸 캠퍼스 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Tr%E1%BA%A7n+%C4%90%E1%BA%A1i+Ngh%C4%A9a+High+School+For+The+Gifted,+An+Kh%C3%A1nh,+Th%E1%BB%A7+%C4%90%E1%BB%A9c&hl=ko&z=15&output=embed"></iframe>
+              <div class="map-bar">
+                <span class="map-addr">Lô P2 Khu tái định cư 38.4 ha, An Khánh, Thủ Đức, Hồ Chí Minh</span>
+                <div class="map-links">
+                  <a class="mini-link" href="https://www.google.com/maps/search/?api=1&query=Tran+Dai+Nghia+High+School+For+The+Gifted+An+Khanh+Ho+Chi+Minh" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-map"></use></svg>큰 지도</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- School B2: Tran Dai Nghia Ly Tu Trong -->
+        <article class="school-card">
+          <div class="school-visual theme-stem">
+            <svg class="bg-art" viewBox="0 0 180 120" fill="none" aria-hidden="true"><path d="M70 16H110M80 16V48L44 104H136L100 48V16" stroke="white" stroke-width="4" stroke-linejoin="round"/><path d="M58 84H122" stroke="white" stroke-width="3"/><circle cx="84" cy="70" r="4" fill="white"/><circle cx="102" cy="94" r="5" fill="white"/></svg>
+            <div class="school-visual-top">
+              <span class="school-region">호찌민시 · 구 1군 도심</span>
+              <a class="photo-pill" href="https://www.google.com/search?tbm=isch&q=Tran+Dai+Nghia+High+School+Ly+Tu+Trong+Ho+Chi+Minh" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-cam"></use></svg>실제 사진 보기</a>
+            </div>
+            <div class="school-visual-title">
+              <h4 class="school-name">쩐다이응이아 영재고 (리뜨쫑)</h4>
+              <p class="school-subname">Tran Dai Nghia High School · Lý Tự Trọng Campus</p>
+            </div>
+          </div>
+          <div class="school-body">
+            <div class="school-tags">
+              <span class="school-tag accent">중·고 연계 영재교육</span>
+              <span class="school-tag">실험실·동아리 활성</span>
+              <span class="school-tag">구 1군 중심</span>
+            </div>
+            <p class="school-desc">호찌민 도심(구 1군)에 위치한 캠퍼스로, 중·고등학교 연계 영재 교육과 풍부한 과목별 실험 연구실로 명성이 높습니다.</p>
+            <div class="school-details">
+              <div class="school-detail-row"><strong>핵심 강점</strong> 다수의 과목별 실험 연구 교실과 실생활 문제 해결 중심의 학생 동아리가 매우 활성화되어 있습니다.</div>
+              <div class="school-detail-row"><strong>추천 협력</strong> 중등~고등 연계 과학 탐구 프로젝트, 학생 동아리 간 비실시간 주제 교류 및 피드백.</div>
+            </div>
+            <div class="map-box">
+              <iframe class="map-frame" title="쩐다이응이아 영재고 리뜨쫑 캠퍼스 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=20+L%C3%BD+T%E1%BB%B1+Tr%E1%BB%8Dng,+B%E1%BA%BFn+Ngh%C3%A9,+Qu%E1%BA%ADn+1,+H%E1%BB%93+Ch%C3%AD+Minh&hl=ko&z=15&output=embed"></iframe>
+              <div class="map-bar">
+                <span class="map-addr">20 Lý Tự Trọng, Bến Nghé, Quận 1, Hồ Chí Minh</span>
+                <div class="map-links">
+                  <a class="mini-link" href="https://www.google.com/maps/search/?api=1&query=20+Ly+Tu+Trong+Tran+Dai+Nghia+High+School+Ho+Chi+Minh" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-map"></use></svg>큰 지도</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- School B3: Le Hong Phong -->
+        <article class="school-card">
+          <div class="school-visual theme-stem">
+            <svg class="bg-art" viewBox="0 0 180 120" fill="none" aria-hidden="true"><polygon points="90,14 110,50 150,56 120,84 128,116 90,98 52,116 60,84 30,56 70,50" stroke="white" stroke-width="3.5" stroke-linejoin="round"/></svg>
+            <div class="school-visual-top">
+              <span class="school-region">호찌민시 · 구 5군</span>
+              <a class="photo-pill" href="https://www.google.com/search?tbm=isch&q=Le+Hong+Phong+High+School+for+the+Gifted+Ho+Chi+Minh" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-cam"></use></svg>실제 사진 보기</a>
+            </div>
+            <div class="school-visual-title">
+              <h4 class="school-name">레홍퐁 영재고등학교</h4>
+              <p class="school-subname">Le Hong Phong High School for The Gifted</p>
+            </div>
+          </div>
+          <div class="school-body">
+            <div class="school-tags">
+              <span class="school-tag accent">남부 최상위 영재고</span>
+              <span class="school-tag">국제 올림피아드 다수 수상</span>
+              <span class="school-tag">기초과학 심화</span>
+            </div>
+            <p class="school-desc">베트남 남부를 대표하는 최상위권 영재고로, 국제 과학·수학 올림피아드 수상자를 다수 배출하는 '영재의 산실'로 불립니다.</p>
+            <div class="school-details">
+              <div class="school-detail-row"><strong>핵심 강점</strong> 고교 졸업률 및 명문대 진학률이 전국 최상위권이며, 물리·화학·생물 등 기초과학 분야 심화 탐구 역량이 매우 뛰어납니다.</div>
+              <div class="school-detail-row"><strong>추천 협력</strong> 물리·데이터 분석·수학적 모델링이 결합된 심화 과학 탐구 교류 및 국제대회 연계.</div>
+            </div>
+            <div class="map-box">
+              <iframe class="map-frame" title="레홍퐁 영재고등학교 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Le+Hong+Phong+High+School+for+the+Gifted,+235+Nguy%E1%BB%85n+V%C4%83n+C%E1%BB%AB,+H%E1%BB%93+Ch%C3%AD+Minh&hl=ko&z=15&output=embed"></iframe>
+              <div class="map-bar">
+                <span class="map-addr">235 Nguyễn Văn Cừ, Phường 4, Quận 5, Hồ Chí Minh</span>
+                <div class="map-links">
+                  <a class="mini-link" href="https://www.google.com/maps/search/?api=1&query=Le+Hong+Phong+High+School+for+the+Gifted+Ho+Chi+Minh" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-map"></use></svg>큰 지도</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- School B4: VNUHCM High School for the Gifted -->
+        <article class="school-card">
+          <div class="school-visual theme-stem">
+            <svg class="bg-art" viewBox="0 0 180 120" fill="none" aria-hidden="true"><rect x="34" y="22" width="112" height="76" rx="10" stroke="white" stroke-width="3.5"/><path d="M56 50L74 64L56 78M84 78H120" stroke="white" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div class="school-visual-top">
+              <span class="school-region">호찌민시 · 구 5군</span>
+              <a class="photo-pill" href="https://www.google.com/search?tbm=isch&q=High+School+for+the+Gifted+VNUHCM" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-cam"></use></svg>실제 사진 보기</a>
+            </div>
+            <div class="school-visual-title">
+              <h4 class="school-name">호찌민 국립대 부설 영재고</h4>
+              <p class="school-subname">High School for the Gifted · VNUHCM (PTNK)</p>
+            </div>
+          </div>
+          <div class="school-body">
+            <div class="school-tags">
+              <span class="school-tag accent">국립대 부설 영재고</span>
+              <span class="school-tag">AI·수학·공학 강점</span>
+              <span class="school-tag">연구 지향</span>
+            </div>
+            <p class="school-desc">베트남 최고 명문인 호찌민 국립대학교(VNU-HCM) 산하의 영재고로, 수학·과학·AI 및 공학 분야에서 두각을 나타내는 학생들이 모입니다.</p>
+            <div class="school-details">
+              <div class="school-detail-row"><strong>핵심 강점</strong> 대학 부설 기관 특유의 학술적·연구 지향적 분위기가 강하며, 소프트웨어·AI·데이터 활용 능력이 탁월합니다.</div>
+              <div class="school-detail-row"><strong>추천 협력</strong> AI 시뮬레이션·Python/HTML 기반 데이터 검증 등 기술 융합형 적정기술 공동 연구.</div>
+            </div>
+            <div class="map-box">
+              <iframe class="map-frame" title="호찌민 국립대 부설 영재고 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=High+School+for+the+Gifted+VNUHCM,+153+Nguy%E1%BB%85n+Ch%C3%AD+Thanh,+H%E1%BB%93+Ch%C3%AD+Minh&hl=ko&z=15&output=embed"></iframe>
+              <div class="map-bar">
+                <span class="map-addr">153 Nguyễn Chí Thanh, Phường 9, Quận 5, Hồ Chí Minh</span>
+                <div class="map-links">
+                  <a class="mini-link" href="https://www.google.com/maps/search/?api=1&query=High+School+for+the+Gifted+VNUHCM+Ho+Chi+Minh" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-map"></use></svg>큰 지도</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- Group C -->
+    <div class="school-group">
+      <h3 class="group-title"><span class="group-index" aria-hidden="true">C</span>나트랑(칸호아성) · 지역 대표 명문고 <span class="tag-soft amber-soft">영어 공용어 권장</span></h3>
+      <p class="hint" style="margin: -4px 0 12px;">나트랑 지역은 정규 고교 내 한국어 채택교가 드물고 대학 중심으로 한국어 교육이 이루어지므로, 영어를 공용어로 삼아 과학 탐구와 문화 교류를 병행하는 방식이 적합합니다.</p>
+      <div class="school-list">
+
+        <!-- School C1: Le Quy Don Nha Trang -->
+        <article class="school-card">
+          <div class="school-visual theme-coast">
+            <svg class="bg-art" viewBox="0 0 180 120" fill="none" aria-hidden="true"><path d="M12 88C34 74 56 74 78 88C100 102 122 102 144 88C156 80 166 78 174 82" stroke="white" stroke-width="4" stroke-linecap="round"/><path d="M24 68L54 32L86 64L116 26L156 68" stroke="white" stroke-width="3.5" stroke-linejoin="round"/></svg>
+            <div class="school-visual-top">
+              <span class="school-region">나트랑 · 박혼옹 신축 캠퍼스</span>
+              <a class="photo-pill" href="https://www.google.com/search?tbm=isch&q=Tr%C6%B0%E1%BB%9Dng+THPT+Chuy%C3%AAn+L%C3%AA+Qu%C3%BD+%C4%90%C3%B4n+Nha+Trang" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-cam"></use></svg>실제 사진 보기</a>
+            </div>
+            <div class="school-visual-title">
+              <h4 class="school-name">나트랑 레꾸이돈 영재고</h4>
+              <p class="school-subname">Trường THPT Chuyên Lê Quý Đôn · Khánh Hòa</p>
+            </div>
+          </div>
+          <div class="school-body">
+            <div class="school-tags">
+              <span class="school-tag accent">칸호아성 1위 영재고</span>
+              <span class="school-tag">현대식 신축 캠퍼스</span>
+              <span class="school-tag">이공계 최상위</span>
+            </div>
+            <p class="school-desc">나트랑이 속한 칸호아성에서 학업 성취도와 국내외 경시대회 수상 실적으로 부동의 선두를 지키는 명문 영재고입니다. (호찌민 레뀌돈고와 별도 학교)</p>
+            <div class="school-details">
+              <div class="school-detail-row"><strong>핵심 강점</strong> 나트랑 남부 박혼옹(Bắc Hòn Ông) 지역에 현대적인 신축 캠퍼스를 갖추고 있으며, 지역 최상위 이공계 인재들이 모여 있습니다.</div>
+              <div class="school-detail-row"><strong>추천 협력</strong> 해안·기후·에너지·수자원 등 나트랑 지역 특성을 반영한 영어 기반 적정기술 과학 탐구 파트너.</div>
+            </div>
+            <div class="map-box">
+              <iframe class="map-frame" title="나트랑 레꾸이돈 영재고 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Tr%C6%B0%E1%BB%9Dng+THPT+Chuy%C3%AAn+L%C3%AA+Qu%C3%BD+%C4%90%C3%B4n,+Nha+Trang,+Kh%C3%A1nh+H%C3%B2a&hl=ko&z=14&output=embed"></iframe>
+              <div class="map-bar">
+                <span class="map-addr">Khu Bắc Hòn Ông, Phước Đồng, Nha Trang, Khánh Hòa</span>
+                <div class="map-links">
+                  <a class="mini-link" href="https://www.google.com/maps/search/?api=1&query=Truong+THPT+Chuyen+Le+Quy+Don+Nha+Trang" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-map"></use></svg>큰 지도</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- School C2: Ly Tu Trong Nha Trang -->
+        <article class="school-card">
+          <div class="school-visual theme-coast">
+            <svg class="bg-art" viewBox="0 0 180 120" fill="none" aria-hidden="true"><path d="M22 104H158M34 104V46H146V104" stroke="white" stroke-width="3.5"/><path d="M26 46L90 18L154 46" stroke="white" stroke-width="3.5" stroke-linejoin="round"/><path d="M74 104V72H106V104" stroke="white" stroke-width="3"/></svg>
+            <div class="school-visual-top">
+              <span class="school-region">나트랑 · 도심 중심부</span>
+              <a class="photo-pill" href="https://www.google.com/search?tbm=isch&q=Tr%C6%B0%E1%BB%9Dng+THPT+L%C3%BD+T%E1%BB%B1+Tr%E1%BB%8Dng+Nha+Trang" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-cam"></use></svg>실제 사진 보기</a>
+            </div>
+            <div class="school-visual-title">
+              <h4 class="school-name">나트랑 리뜨쫑 고등학교</h4>
+              <p class="school-subname">Trường THPT Lý Tự Trọng · Nha Trang</p>
+            </div>
+          </div>
+          <div class="school-body">
+            <div class="school-tags">
+              <span class="school-tag accent">나트랑 대표 일반고</span>
+              <span class="school-tag">도심 접근성 우수</span>
+              <span class="school-tag">오랜 전통</span>
+            </div>
+            <p class="school-desc">나트랑 도심에 위치한 역사 깊은 공립 명문 일반 고등학교로, 영재고 외에 지역에서 가장 높은 인지도와 안정적인 학업 분위기를 갖추고 있습니다.</p>
+            <div class="school-details">
+              <div class="school-detail-row"><strong>핵심 강점</strong> 폭넓은 일반고 학생층과 도심 접근성 덕분에 방문 미팅 및 일상 밀착형 과학·문화 교류에 유리합니다.</div>
+              <div class="school-detail-row"><strong>추천 협력</strong> 일반고 학생 눈높이에 맞춘 생활 속 문제 해결 탐구 및 한-베 청소년 문화·과학 교류.</div>
+            </div>
+            <div class="map-box">
+              <iframe class="map-frame" title="나트랑 리뜨쫑 고등학교 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Tr%C6%B0%E1%BB%9Dng+THPT+L%C3%BD+T%E1%BB%B1+Tr%E1%BB%8Dng,+13+L%C3%BD+T%E1%BB%B1+Tr%E1%BB%8Dng,+Nha+Trang&hl=ko&z=15&output=embed"></iframe>
+              <div class="map-bar">
+                <span class="map-addr">13 Lý Tự Trọng, Lộc Thọ, Nha Trang, Khánh Hòa</span>
+                <div class="map-links">
+                  <a class="mini-link" href="https://www.google.com/maps/search/?api=1&query=Truong+THPT+Ly+Tu+Trong+Nha+Trang" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-map"></use></svg>큰 지도</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- Official Hub Card -->
+    <div class="school-group tip-card">
+      <h3 class="group-title"><span class="group-index" aria-hidden="true">★</span>공식 연계 창구 · 실무 매칭 허브</h3>
+      <article class="school-card">
+        <div class="school-visual theme-office">
+          <svg class="bg-art" viewBox="0 0 180 120" fill="none" aria-hidden="true"><circle cx="90" cy="60" r="42" stroke="white" stroke-width="3.5"/><path d="M48 60H132M90 18C104 34 104 86 90 102M90 18C76 34 76 86 90 102" stroke="white" stroke-width="3"/></svg>
+          <div class="school-visual-top">
+            <span class="school-region">한국 교육부 산하 · 호찌민시</span>
+            <a class="photo-pill" href="https://www.google.com/search?tbm=isch&q=%ED%98%B8%EC%B9%98%EB%AF%BC%EC%8B%9C%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EC%9B%90" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-cam"></use></svg>기관 사진 보기</a>
+          </div>
+          <div class="school-visual-title">
+            <h4 class="school-name">호치민시한국교육원</h4>
+            <p class="school-subname">Korean Education Center in Ho Chi Minh City</p>
+          </div>
+        </div>
+        <div class="school-body">
+          <div class="school-tags">
+            <span class="school-tag accent">한국어 채택교 총괄</span>
+            <span class="school-tag">공문 협조·매칭 지원</span>
+            <span class="school-tag">베트남 남부 관할</span>
+          </div>
+          <p class="school-desc">베트남 남부 지역 초·중·고의 한국어 채택교 지정 및 한국어 교육 지원을 총괄하는 공식 기관입니다. 개별 학교에 직접 연락하기 전 교육원을 통해 매칭을 문의하면 학교 선정과 공문 협조가 훨씬 수월합니다.</p>
+          <div class="school-details">
+            <div class="school-detail-row"><strong>활용 방법</strong> 한국어 채택교 목록(중·고교 포함)을 관리하고 있으므로, <strong>DRAFT 2(호치민시한국교육원용 국문 초안)</strong>를 활용해 과학 국제협력수업 취지를 전달하고 자매결연·공동 수업 매칭 협조를 요청하세요.</div>
+          </div>
+          <div class="map-box">
+            <iframe class="map-frame" title="호치민시한국교육원 위치 지도" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Korean+Education+Center+in+Ho+Chi+Minh+City&hl=ko&z=15&output=embed"></iframe>
+            <div class="map-bar">
+              <span class="map-addr">47 Nguyễn Cư Trinh, Quận 1, Hồ Chí Minh (호치민시한국교육원)</span>
+              <div class="map-links">
+                <a class="mini-link teal" href="https://www.google.com/maps/search/?api=1&query=Korean+Education+Center+in+Ho+Chi+Minh+City" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-map"></use></svg>큰 지도</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <p class="disclaimer">※ 지도는 인터넷 연결 시 Google 지도 임베드로 자동 표시되며, 각 카드의 「실제 사진 보기」 및 「큰 지도」 버튼으로 최신 캠퍼스 사진과 길찾기를 바로 확인할 수 있습니다. 각 학교의 최신 공식 이메일·담당자 정보는 발송 전 별도 확인이 필요합니다.</p>
+  </section>
+
+  <!-- ============ 07 체크리스트 ============ -->
+  <section class="section" id="checklist" aria-labelledby="h-checklist">
+    <div class="sec-head">
+      <span class="sec-num">07</span>
+      <h2 class="sec-title" id="h-checklist">발송 전 체크리스트</h2>
+      <p class="sec-desc">체크 상태는 이 브라우저에만 자동 저장됩니다. 외부 링크 공유 전에 꼭 확인해 주세요.</p>
+    </div>
+
+    <div class="card">
+      <div class="check-progress">
+        <div class="check-bar" aria-hidden="true"><span id="checkBar"></span></div>
+        <span class="check-count" id="checkCount" aria-live="polite">0 / 5 완료</span>
+        <button type="button" class="reset-btn" id="resetChecklist">초기화</button>
+      </div>
+      <ul class="checklist">
+        <li>
+          <label class="check-item">
+            <input type="checkbox" data-check-id="c1">
+            <span class="check-text"><strong>솔브에이아이</strong> 팀 <code>5+. 시뮬레이션</code> 2번(<code>메모 정리기</code>) API 키 의심 문자열 폐기·재발급 및 설명란 삭제 (외부 링크 공유 전 필수)</span>
+          </label>
+        </li>
+        <li>
+          <label class="check-item">
+            <input type="checkbox" data-check-id="c2">
+            <span class="check-text">교육청 국제협력부서 / 호치민시한국교육원 / 대상 고등학교 실제 수신 이메일 주소 확인 및 입력</span>
+          </label>
+        </li>
+        <li>
+          <label class="check-item">
+            <input type="checkbox" data-check-id="c3">
+            <span class="check-text">영문(DRAFT 3)·베트남어(DRAFT 4) 메일 발송 시 대상 학교명·담당자 호칭 최종 확인</span>
+          </label>
+        </li>
+        <li>
+          <label class="check-item">
+            <input type="checkbox" data-check-id="c4">
+            <span class="check-text">필요 시 1페이지 국·영문 수업 개요서 PDF 별도 첨부 여부 결정</span>
+          </label>
+        </li>
+        <li>
+          <label class="check-item">
+            <input type="checkbox" data-check-id="c5">
+            <span class="check-text">베트남 방문 일정(2027-01-04~11) 중 방문·통화 가능 시간대 확인</span>
+          </label>
+        </li>
+      </ul>
+      <p class="small-note">※ 저장이 막힌 환경(일부 파일 미리보기 앱·시크릿 모드)에서는 화면을 닫으면 체크가 초기화될 수 있습니다.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <p><strong>한-베트남 과학 국제협력수업 제안 키트</strong> · 김형진 · 2026-12-29 개정본</p>
+    <p>단일 HTML 파일 · 상단 탭 전환 방식 · 인쇄 시 전체 섹션과 메일 초안 4종이 모두 표시됩니다.</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ---------- helpers ---------- */
+  function closestBy(node, fn) {
+    while (node && node !== document) {
+      if (fn(node)) return node;
+      node = node.parentNode;
+    }
+    return null;
+  }
+  function closestClass(node, cls) {
+    return closestBy(node, function (n) { return !!(n.classList && n.classList.contains(cls)); });
+  }
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg) {
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    if (toastTimer) window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(function () {
+      toastEl.classList.remove('show');
+      toastTimer = null;
+    }, 1900);
+  }
+
+  /* ---------- copy (clipboard API + textarea fallback) ---------- */
+  function getText(el) {
+    var t = el ? (el.textContent || '') : '';
+    return t.replace(/\u00a0/g, ' ').replace(/\r\n/g, '\n').trim();
+  }
+
+  function fallbackCopy(text) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '0';
+    ta.style.left = '0';
+    ta.style.width = '1px';
+    ta.style.height = '1px';
+    ta.style.padding = '0';
+    ta.style.border = '0';
+    ta.style.opacity = '0';
+    ta.style.fontSize = '16px';
+    var active = document.activeElement;
+    document.body.appendChild(ta);
+    var ok = false;
+    try {
+      ta.focus();
+      ta.select();
+      ta.setSelectionRange(0, ta.value.length);
+      ok = document.execCommand('copy');
+    } catch (err) {
+      ok = false;
+    }
+    document.body.removeChild(ta);
+    if (active && typeof active.focus === 'function') {
+      try { active.focus(); } catch (err2) {}
+    }
+    return ok;
+  }
+
+  function copyText(text) {
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      try {
+        navigator.clipboard.writeText(text).then(function () {
+          showToast('복사되었어요!');
+        }).catch(function () {
+          if (fallbackCopy(text)) showToast('복사되었어요!');
+          else showToast('복사에 실패했어요. 본문을 길게 눌러 선택해 주세요.');
+        });
+        return;
+      } catch (err) {
+        /* fall through to fallback */
+      }
+    }
+    if (fallbackCopy(text)) showToast('복사되었어요!');
+    else showToast('복사에 실패했어요. 본문을 길게 눌러 선택해 주세요.');
+  }
+
+  document.addEventListener('click', function (e) {
+    var btn = closestBy(e.target, function (n) {
+      return !!(n.matches && n.matches('button[data-copy], button[data-copy-both], button[data-copy-url]'));
+    });
+    if (!btn) return;
+    var text = '';
+    if (btn.hasAttribute('data-copy-url')) {
+      text = btn.getAttribute('data-copy-url') || '';
+    } else if (btn.hasAttribute('data-copy-both')) {
+      var ids = (btn.getAttribute('data-copy-both') || '').split('|');
+      var sEl = ids[0] ? document.querySelector(ids[0]) : null;
+      var bEl = ids[1] ? document.querySelector(ids[1]) : null;
+      if (!sEl || !bEl) return;
+      text = getText(sEl) + '\n\n' + getText(bEl);
+    } else {
+      var sel = btn.getAttribute('data-copy');
+      var el = sel ? document.querySelector(sel) : null;
+      if (!el) return;
+      text = getText(el);
+    }
+    if (!text) return;
+    copyText(text);
+    btn.classList.add('copied');
+    window.setTimeout(function () { btn.classList.remove('copied'); }, 1200);
+  });
+
+  /* ---------- email draft tabs ---------- */
+  var tablist = document.querySelector('[role="tablist"]');
+  if (tablist) {
+    var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]'));
+    var selectTab = function (index, moveFocus) {
+      tabs.forEach(function (tab, i) {
+        var on = (i === index);
+        tab.setAttribute('aria-selected', on ? 'true' : 'false');
+        tab.tabIndex = on ? 0 : -1;
+        var panel = document.getElementById(tab.getAttribute('aria-controls'));
+        if (panel) panel.classList.toggle('active', on);
+      });
+      if (moveFocus && tabs[index]) tabs[index].focus();
+    };
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener('click', function () { selectTab(i, false); });
+      tab.addEventListener('keydown', function (e) {
+        var k = e.key;
+        if (k === 'ArrowRight' || k === 'ArrowDown') { e.preventDefault(); selectTab((i + 1) % tabs.length, true); }
+        else if (k === 'ArrowLeft' || k === 'ArrowUp') { e.preventDefault(); selectTab((i - 1 + tabs.length) % tabs.length, true); }
+        else if (k === 'Home') { e.preventDefault(); selectTab(0, true); }
+        else if (k === 'End') { e.preventDefault(); selectTab(tabs.length - 1, true); }
+      });
+    });
+  }
+
+  /* ---------- main section tabs & #cases sub-tabs ---------- */
+  var navRow = document.getElementById('navRow');
+  var navTabs = navRow ? Array.prototype.slice.call(navRow.querySelectorAll('button.chip[data-section]')) : [];
+  var allSections = Array.prototype.slice.call(document.querySelectorAll('main > section.section'));
+
+  var subTabs = Array.prototype.slice.call(document.querySelectorAll('button.sub-tab[data-sub]'));
+  var subPanels = Array.prototype.slice.call(document.querySelectorAll('#cases .sub-panel'));
+
+  function activateSubTab(subId) {
+    subTabs.forEach(function (btn) {
+      var on = (btn.getAttribute('data-sub') === subId);
+      btn.classList.toggle('active', on);
+      btn.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    subPanels.forEach(function (panel) {
+      panel.classList.toggle('active', panel.id === subId);
+    });
+    if (subId === 'cases-schrodinger') { drawSchrodSim(); }
+    if (subId === 'cases-solveai') { drawSolveSim(); }
+  }
+
+  subTabs.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      activateSubTab(btn.getAttribute('data-sub'));
+    });
+  });
+
+  function activateSection(id, scrollTop, pushHash) {
+    var exists = allSections.some(function (s) { return s.id === id; });
+    if (!exists && allSections.length) id = allSections[0].id;
+
+    allSections.forEach(function (sec) {
+      sec.classList.toggle('active', sec.id === id);
+    });
+    navTabs.forEach(function (btn) {
+      var on = (btn.getAttribute('data-section') === id);
+      btn.classList.toggle('active', on);
+      btn.setAttribute('aria-selected', on ? 'true' : 'false');
+      if (on && navRow && navRow.scrollWidth > navRow.clientWidth + 4) {
+        var targetLeft = btn.offsetLeft - (navRow.clientWidth - btn.offsetWidth) / 2;
+        if (targetLeft < 0) targetLeft = 0;
+        try { navRow.scrollTo({ left: targetLeft, behavior: 'smooth' }); }
+        catch (err) { navRow.scrollLeft = targetLeft; }
+      }
+    });
+
+    if (id === 'cases') {
+      var activeSub = document.querySelector('#cases .sub-panel.active');
+      if (activeSub && activeSub.id === 'cases-schrodinger') drawSchrodSim();
+      if (activeSub && activeSub.id === 'cases-solveai') drawSolveSim();
+    }
+
+    if (pushHash) {
+      try { history.replaceState(null, '', '#' + id); } catch (err) {}
+    }
+    if (scrollTop) {
+      var navEl = document.querySelector('.nav');
+      var topY = navEl ? Math.max(0, navEl.offsetTop - 4) : 0;
+      if (window.pageYOffset > topY + 20) {
+        window.scrollTo({ top: topY, behavior: 'smooth' });
+      }
+    }
+  }
+
+  navTabs.forEach(function (btn, idx) {
+    btn.addEventListener('click', function () {
+      activateSection(btn.getAttribute('data-section'), true, true);
+    });
+    btn.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        var next = navTabs[(idx + 1) % navTabs.length];
+        next.focus();
+        activateSection(next.getAttribute('data-section'), true, true);
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        var prev = navTabs[(idx - 1 + navTabs.length) % navTabs.length];
+        prev.focus();
+        activateSection(prev.getAttribute('data-section'), true, true);
+      }
+    });
+  });
+
+  document.addEventListener('click', function (e) {
+    var jSub = closestBy(e.target, function (n) {
+      return !!(n.matches && n.matches('[data-jump-sub]'));
+    });
+    if (jSub) {
+      activateSection('cases', true, true);
+      activateSubTab(jSub.getAttribute('data-jump-sub'));
+      return;
+    }
+  });
+
+  /* ---------- Simulator 1: 슈뢰딩거의 고양이들 (다이어그램 + 그래프 + 스토리 해석) ---------- */
+  function drawSchrodSim() {
+    var mEl = document.getElementById('s-mass');
+    var wEl = document.getElementById('s-width');
+    var bEl = document.getElementById('s-belt');
+    var rEl = document.getElementById('s-dist');
+    var gEl = document.getElementById('s-gait');
+    var canvas = document.getElementById('s-canvas');
+    var diag = document.getElementById('s-diagram');
+    if (!mEl || !wEl || !bEl || !rEl || !gEl || !canvas) return;
+
+    var m = parseFloat(mEl.value);
+    var w = parseFloat(wEl.value);
+    var belt = parseFloat(bEl.value);
+    var r = parseFloat(rEl.value);
+    var gait = parseFloat(gEl.value);
+
+    document.getElementById('s-mass-v').textContent = m.toFixed(1) + ' kg';
+    document.getElementById('s-width-v').textContent = w.toFixed(1) + ' cm';
+    document.getElementById('s-belt-v').textContent = belt.toFixed(0) + ' %';
+    document.getElementById('s-dist-v').textContent = r.toFixed(0) + ' cm';
+    var gaitText = gait <= 1.05 ? '정지 (1.00x)' : (gait <= 1.3 ? '평지 (1.25x)' : '계단 (1.45x)');
+    document.getElementById('s-gait-v').textContent = gaitText;
+
+    // Strap belt also damps dynamic bouncing (up to 35% reduction in excess dynamic factor)
+    var effGait = 1 + (gait - 1) * (1 - 0.7 * (belt / 100));
+
+    var F_total = m * 9.8;
+    var area = 2 * (w / 100) * 0.15;
+    var F_shoulder = F_total * (1 - belt / 100);
+    var P_static = (F_shoulder / area) / 1000;
+    var P_dyn = P_static * effGait;
+    var torque = F_shoulder * (r / 100);
+
+    var areaBase = 2 * (3.5 / 100) * 0.15;
+    var P_base_dyn = ((F_total / areaBase) / 1000) * gait;
+    var T_base = F_total * 0.18;
+
+    document.getElementById('s-out-p').textContent = P_static.toFixed(1) + ' kPa';
+    document.getElementById('s-out-dp').textContent = P_dyn.toFixed(1) + ' kPa';
+    document.getElementById('s-out-t').textContent = torque.toFixed(1) + ' N·m';
+
+    var kpiP = document.getElementById('s-kpi-p');
+    var kpiDP = document.getElementById('s-kpi-dp');
+    var insight = document.getElementById('s-insight');
+    kpiP.className = 'sim-kpi';
+    kpiDP.className = 'sim-kpi';
+    insight.className = 'story-insight';
+
+    var pRed = Math.round((1 - P_dyn / P_base_dyn) * 100);
+    var tRed = Math.round((1 - torque / T_base) * 100);
+
+    if (P_dyn <= 4.5) {
+      kpiP.classList.add('ok'); kpiDP.classList.add('ok');
+      insight.textContent = '안정 설계 달성: 보행·계단 충격까지 고려한 동적 압력(' + P_dyn.toFixed(1) + ' kPa)이 어깨 압통 역치(5.5 kPa) 이하입니다. 같은 무게의 일반 가방 대비 동적 압력 ' + Math.max(0, pRed) + '% 감소, 척추 토크 ' + Math.max(0, tRed) + '% 감소 효과를 보입니다.';
+    } else if (P_dyn <= 5.5) {
+      kpiP.classList.add('warn'); kpiDP.classList.add('warn');
+      insight.classList.add('warn');
+      insight.textContent = '주의 구간: 정적 압력은 견딜 만하지만 이동 중 충격이 더해지면 압통 역치(5.5 kPa)에 근접합니다. 어깨끈 너비를 넓히거나 허리·가슴 스트랩 분산율을 높여 보세요.';
+    } else {
+      kpiP.classList.add('bad'); kpiDP.classList.add('bad');
+      insight.classList.add('bad');
+      insight.textContent = '압통 역치 초과(통증 위험): 동적 압력이 ' + P_dyn.toFixed(1) + ' kPa로 임계치(5.5 kPa)를 넘었습니다. 시나리오 C처럼 넓은 끈 + 스트랩 분산 + 등 밀착 수납을 적용해 변화를 확인해 보세요.';
+    }
+
+    // Draw Biomechanical Side Diagram
+    if (diag) {
+      var dctx = diag.getContext('2d');
+      var DW = diag.width, DH = diag.height;
+      dctx.clearRect(0, 0, DW, DH);
+      dctx.fillStyle = '#3d4f66';
+      dctx.font = 'bold 11px -apple-system, sans-serif';
+      dctx.fillText('측면 생체역학 모식도', 12, 18);
+
+      // Torso & head
+      var spineX = 110;
+      dctx.strokeStyle = '#132a4f';
+      dctx.lineWidth = 4;
+      dctx.beginPath();
+      dctx.moveTo(spineX, 58); dctx.lineTo(spineX, 152); // spine
+      dctx.stroke();
+      dctx.fillStyle = '#eaf0f8';
+      dctx.strokeStyle = '#132a4f';
+      dctx.lineWidth = 2.5;
+      dctx.beginPath(); dctx.arc(spineX, 42, 13, 0, Math.PI * 2); dctx.fill(); dctx.stroke();
+
+      // Pelvis & legs hint
+      dctx.beginPath();
+      dctx.moveTo(spineX, 152); dctx.lineTo(spineX - 8, 196);
+      dctx.moveTo(spineX, 152); dctx.lineTo(spineX + 10, 196);
+      dctx.stroke();
+
+      // Backpack box positioned by r (distance from spine)
+      var bagDistPx = 14 + ((r - 6) / 16) * 44;
+      var bagW = 38;
+      var bagH = 66;
+      var bagX = spineX + bagDistPx;
+      var bagY = 66;
+      dctx.fillStyle = P_dyn <= 4.5 ? '#d9f2ec' : (P_dyn <= 5.5 ? '#fef3c7' : '#fee2e2');
+      dctx.strokeStyle = P_dyn <= 4.5 ? '#0f766e' : (P_dyn <= 5.5 ? '#b45309' : '#b91c1c');
+      dctx.lineWidth = 2;
+      dctx.beginPath();
+      dctx.roundRect ? dctx.roundRect(bagX, bagY, bagW, bagH, 8) : dctx.rect(bagX, bagY, bagW, bagH);
+      dctx.fill(); dctx.stroke();
+
+      // Center of mass dot
+      var comX = bagX + bagW / 2;
+      var comY = bagY + bagH / 2;
+      dctx.fillStyle = '#132a4f';
+      dctx.beginPath(); dctx.arc(comX, comY, 4.5, 0, Math.PI * 2); dctx.fill();
+
+      // Distance r line
+      dctx.strokeStyle = '#0f766e';
+      dctx.setLineDash([3, 3]);
+      dctx.beginPath(); dctx.moveTo(spineX, comY); dctx.lineTo(comX, comY); dctx.stroke();
+      dctx.setLineDash([]);
+      dctx.fillStyle = '#0f766e';
+      dctx.font = 'bold 11px ui-monospace, monospace';
+      dctx.fillText('r=' + r + 'cm', spineX + 6, comY - 6);
+
+      // Shoulder strap load arrow
+      var shLen = 16 + (1 - belt / 100) * 28;
+      dctx.strokeStyle = '#dc2626';
+      dctx.lineWidth = 3;
+      dctx.beginPath(); dctx.moveTo(spineX - 20, 64); dctx.lineTo(spineX - 20, 64 + shLen); dctx.stroke();
+      dctx.fillStyle = '#dc2626';
+      dctx.font = 'bold 10px -apple-system, sans-serif';
+      dctx.fillText('어깨 ' + Math.round(100 - belt) + '%', 14, 78);
+
+      // Belt load transfer arrow (if belt > 0)
+      if (belt > 0) {
+        dctx.strokeStyle = '#0d9488';
+        dctx.lineWidth = 3;
+        dctx.beginPath(); dctx.moveTo(bagX, 134); dctx.lineTo(spineX - 10, 146); dctx.stroke();
+        dctx.fillStyle = '#0c645c';
+        dctx.fillText('허리분산 ' + belt + '%', 14, 152);
+      }
+
+      // Gravity vector from COM
+      dctx.strokeStyle = '#1c3f73';
+      dctx.lineWidth = 2.5;
+      dctx.beginPath(); dctx.moveTo(comX, comY); dctx.lineTo(comX, comY + 34); dctx.stroke();
+      dctx.fillStyle = '#1c3f73';
+      dctx.font = 'bold 10px ui-monospace, monospace';
+      dctx.fillText(m.toFixed(1) + 'kg', comX - 14, comY + 48);
+    }
+
+    // Draw Bar Chart
+    var ctx = canvas.getContext('2d');
+    var W = canvas.width, H = canvas.height;
+    ctx.clearRect(0, 0, W, H);
+    var padT = 32, padB = 34;
+    var chartH = H - padT - padB;
+    var maxP = Math.max(12, P_base_dyn * 1.15, P_dyn * 1.15);
+    var maxT = Math.max(25, T_base * 1.15, torque * 1.15);
+
+    ctx.font = 'bold 11px -apple-system, sans-serif';
+    ctx.fillStyle = '#3d4f66';
+    ctx.fillText('동적 압력 비교 (kPa)', 24, 18);
+    ctx.fillText('척추 토크 비교 (N·m)', 192, 18);
+
+    // Threshold line (5.5 kPa)
+    var thY = padT + chartH * (1 - 5.5 / maxP);
+    ctx.strokeStyle = '#d9534f';
+    ctx.setLineDash([4, 3]);
+    ctx.beginPath(); ctx.moveTo(14, thY); ctx.lineTo(162, thY); ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.fillStyle = '#9f1c1c';
+    ctx.font = 'bold 10px -apple-system, sans-serif';
+    ctx.fillText('역치 5.5', 118, Math.max(padT + 10, thY - 4));
+
+    ctx.strokeStyle = '#cbd5e1';
+    ctx.beginPath();
+    ctx.moveTo(14, padT + chartH); ctx.lineTo(162, padT + chartH);
+    ctx.moveTo(180, padT + chartH); ctx.lineTo(318, padT + chartH);
+    ctx.stroke();
+
+    function drawBar(x, val, maxVal, color, label) {
+      var h = Math.max(4, (val / maxVal) * chartH);
+      var y = padT + chartH - h;
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      ctx.roundRect ? ctx.roundRect(x, y, 42, h, [5, 5, 0, 0]) : ctx.rect(x, y, 42, h);
+      ctx.fill();
+      ctx.fillStyle = '#12223a';
+      ctx.font = 'bold 11px ui-monospace, monospace';
+      ctx.textAlign = 'center';
+      ctx.fillText(val.toFixed(1), x + 21, y - 5);
+      ctx.fillStyle = '#475569';
+      ctx.font = '600 10px -apple-system, sans-serif';
+      ctx.fillText(label, x + 21, H - 12);
+      ctx.textAlign = 'left';
+    }
+
+    drawBar(28, P_base_dyn, maxP, '#94a3b8', '일반 가방');
+    drawBar(96, P_dyn, maxP, P_dyn <= 4.5 ? '#0d9488' : (P_dyn <= 5.5 ? '#d97706' : '#dc2626'), '현재 설계');
+    drawBar(196, T_base, maxT, '#94a3b8', '일반 가방');
+    drawBar(260, torque, maxT, '#1c3f73', '현재 설계');
+  }
+
+  function setSchrodScenario(activeId, mass, width, belt, dist, gait) {
+    ['s-scen-a', 's-scen-b', 's-scen-c'].forEach(function (id) {
+      var b = document.getElementById(id);
+      if (b) b.classList.toggle('active', id === activeId);
+    });
+    if (document.getElementById('s-mass')) {
+      document.getElementById('s-mass').value = mass;
+      document.getElementById('s-width').value = width;
+      document.getElementById('s-belt').value = belt;
+      document.getElementById('s-dist').value = dist;
+      document.getElementById('s-gait').value = String(gait);
+      drawSchrodSim();
+    }
+  }
+
+  ['s-mass', 's-width', 's-belt', 's-dist', 's-gait'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) el.addEventListener('input', drawSchrodSim);
+    if (el && el.tagName === 'SELECT') el.addEventListener('change', drawSchrodSim);
+  });
+  var sScenA = document.getElementById('s-scen-a');
+  var sScenB = document.getElementById('s-scen-b');
+  var sScenC = document.getElementById('s-scen-c');
+  if (sScenA) sScenA.addEventListener('click', function () { setSchrodScenario('s-scen-a', 10, 3.5, 0, 18, 1.45); });
+  if (sScenB) sScenB.addEventListener('click', function () { setSchrodScenario('s-scen-b', 10, 3.5, 0, 9, 1.25); });
+  if (sScenC) sScenC.addEventListener('click', function () { setSchrodScenario('s-scen-c', 10, 7.0, 40, 9, 1.45); });
+
+  /* ---------- Simulator 2: 솔브에이아이 (30일 망각곡선 + 3문항 인출 퀴즈 루프) ---------- */
+  function drawSolveSim() {
+    var dEl = document.getElementById('a-diff');
+    var tEl = document.getElementById('a-target');
+    var bEl = document.getElementById('a-boost');
+    var canvas = document.getElementById('a-canvas');
+    if (!dEl || !tEl || !bEl || !canvas) return;
+
+    var diff = parseFloat(dEl.value);
+    var target = parseFloat(tEl.value) / 100;
+    var boost = parseFloat(bEl.value);
+
+    var diffLabel = diff <= 0.8 ? '쉬움' : (diff <= 1.2 ? '보통' : '어려움');
+    var boostLabel = boost <= 1.4 ? '단순 재독' : (boost <= 1.9 ? '부분 인출' : '능동 인출');
+    document.getElementById('a-diff-v').textContent = diffLabel + ' (' + diff.toFixed(1) + 'x)';
+    document.getElementById('a-target-v').textContent = Math.round(target * 100) + ' %';
+    document.getElementById('a-boost-v').textContent = boost.toFixed(1) + 'x (' + boostLabel + ')';
+
+    var days = 30;
+    var step = 0.25;
+    var S0 = 3.2 / diff;
+
+    var crPts = [];
+    for (var t = 0; t <= days; t += step) {
+      crPts.push({ t: t, r: Math.exp(-t / S0) });
+    }
+
+    var srPts = [];
+    var S = S0;
+    var lastRev = 0;
+    var revDays = [];
+    for (var t2 = 0; t2 <= days; t2 += step) {
+      var r2 = Math.exp(-(t2 - lastRev) / S);
+      if (t2 > 0 && r2 <= target && revDays.length < 25) {
+        revDays.push(Math.round(t2 * 10) / 10);
+        lastRev = t2;
+        S = S * boost;
+        r2 = 1.0;
+      }
+      srPts.push({ t: t2, r: r2 });
+    }
+
+    var finalSR = srPts[srPts.length - 1].r * 100;
+    var finalCR = crPts[crPts.length - 1].r * 100;
+    document.getElementById('a-out-sr').textContent = finalSR.toFixed(0) + '%';
+    document.getElementById('a-out-cr').textContent = finalCR.toFixed(0) + '%';
+    document.getElementById('a-out-cnt').textContent = revDays.length + '회';
+
+    var pillsEl = document.getElementById('a-schedule-pills');
+    if (pillsEl) {
+      pillsEl.innerHTML = '';
+      if (revDays.length) {
+        revDays.slice(0, 10).forEach(function (d, idx) {
+          var sp = document.createElement('span');
+          sp.className = 'sched-pill';
+          sp.textContent = (idx + 1) + '차 복습 · Day ' + d;
+          pillsEl.appendChild(sp);
+        });
+        if (revDays.length > 10) {
+          var more = document.createElement('span');
+          more.className = 'sched-pill';
+          more.textContent = '+ ' + (revDays.length - 10) + '회 더 필요';
+          pillsEl.appendChild(more);
+        }
+      }
+    }
+
+    var insight = document.getElementById('a-insight');
+    if (insight) {
+      insight.className = 'story-insight';
+      if (boost <= 1.35) {
+        insight.classList.add('warn');
+        insight.textContent = '단순 재독 한계: 기억 강화 계수(' + boost.toFixed(1) + 'x)가 낮아 30일간 ' + revDays.length + '회나 반복해야 기억이 유지됩니다. 인출 퀴즈(2.2x 이상)로 전환하면 복습 횟수가 크게 줄어듭니다.';
+      } else {
+        insight.textContent = 'AI 간격 인출 효과: 복습 없이 방치하면 30일 후 ' + finalCR.toFixed(0) + '%까지 떨어지지만, 잊기 직전 타이밍에 단 ' + revDays.length + '회 인출 복습만으로 30일 내내 ' + Math.round(target * 100) + '% 이상(' + finalSR.toFixed(0) + '%)을 유지합니다.';
+      }
+    }
+
+    var ctx = canvas.getContext('2d');
+    var W = canvas.width, H = canvas.height;
+    ctx.clearRect(0, 0, W, H);
+    var padL = 44, padR = 18, padT = 26, padB = 30;
+    var cw = W - padL - padR, ch = H - padT - padB;
+
+    ctx.strokeStyle = '#e6edf4';
+    ctx.fillStyle = '#64748b';
+    ctx.font = '600 11px ui-monospace, monospace';
+    [0, 25, 50, 75, 100].forEach(function (pct) {
+      var y = padT + ch * (1 - pct / 100);
+      ctx.beginPath(); ctx.moveTo(padL, y); ctx.lineTo(W - padR, y); ctx.stroke();
+      ctx.fillText(pct + '%', 6, y + 4);
+    });
+    [0, 5, 10, 15, 20, 25, 30].forEach(function (d) {
+      var x = padL + (d / days) * cw;
+      ctx.fillText(d + '일', x - 8, H - 10);
+    });
+
+    var ty = padT + ch * (1 - target);
+    ctx.strokeStyle = '#f59e0b';
+    ctx.setLineDash([4, 4]);
+    ctx.beginPath(); ctx.moveTo(padL, ty); ctx.lineTo(W - padR, ty); ctx.stroke();
+    ctx.setLineDash([]);
+
+    ctx.strokeStyle = '#94a3b8';
+    ctx.lineWidth = 2.2;
+    ctx.beginPath();
+    crPts.forEach(function (p, i) {
+      var x = padL + (p.t / days) * cw;
+      var y = padT + ch * (1 - p.r);
+      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    });
+    ctx.stroke();
+
+    ctx.strokeStyle = '#0d9488';
+    ctx.lineWidth = 2.8;
+    ctx.beginPath();
+    srPts.forEach(function (p, i) {
+      var x = padL + (p.t / days) * cw;
+      var y = padT + ch * (1 - p.r);
+      if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    });
+    ctx.stroke();
+
+    ctx.font = 'bold 11px -apple-system, sans-serif';
+    ctx.fillStyle = '#0d9488'; ctx.fillText('━ 현재 복습 전략', padL + 8, 16);
+    ctx.fillStyle = '#64748b'; ctx.fillText('━ 복습 없음 (벼락치기)', padL + 130, 16);
+    ctx.fillStyle = '#b45309'; ctx.fillText('┄ 목표 유지율', padL + 285, 16);
+  }
+
+  function setSolveScenario(activeId, diff, target, boost) {
+    ['a-scen-a', 'a-scen-b', 'a-scen-c'].forEach(function (id) {
+      var b = document.getElementById(id);
+      if (b) b.classList.toggle('active', id === activeId);
+    });
+    if (document.getElementById('a-diff')) {
+      document.getElementById('a-diff').value = diff;
+      document.getElementById('a-target').value = target;
+      document.getElementById('a-boost').value = boost;
+      drawSolveSim();
+    }
+  }
+
+  ['a-diff', 'a-target', 'a-boost'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) el.addEventListener('input', drawSolveSim);
+  });
+  var aScenA = document.getElementById('a-scen-a');
+  var aScenB = document.getElementById('a-scen-b');
+  var aScenC = document.getElementById('a-scen-c');
+  if (aScenA) aScenA.addEventListener('click', function () { setSolveScenario('a-scen-a', 1.4, 65, 1.1); });
+  if (aScenB) aScenB.addEventListener('click', function () { setSolveScenario('a-scen-b', 1.1, 80, 1.2); });
+  if (aScenC) aScenC.addEventListener('click', function () { setSolveScenario('a-scen-c', 1.0, 80, 2.3); });
+
+  /* ---------- 3-Question Retrieval Practice Loop ---------- */
+  var QUIZ_ITEMS = [
+    {
+      q: '1. 로디거(Roediger)의 시험 효과(Testing Effect)에 따르면 장기기억 형성에 가장 효과적인 학습 방식은?',
+      opts: [
+        '시험 전날 요약 노트를 연속으로 5번 소리 내어 다시 읽기',
+        '책을 덮고 스스로 기억을 꺼내 보며 문제를 푸는 인출 연습',
+        '교과서 모든 문장에 형광펜으로 밑줄을 긋고 한 번에 암기하기'
+      ],
+      ans: 1,
+      okMsg: '정답! 인출에 성공해 기억 안정도(S)가 크게 증가했습니다.',
+      noMsg: '오답! 단순 재독보다 능동적 인출이 장기기억 경로를 강화합니다.'
+    },
+    {
+      q: '2. 비요크(Bjork)의 "바람직한 어려움(Desirable Difficulty)" 관점에서 가장 이상적인 복습 시점은?',
+      opts: [
+        '방금 암기한 직후 100% 기억날 때 바로 반복하기',
+        '기억 유지율이 75~85% 수준으로 떨어져 잊어버리기 직전일 때',
+        '시험이 끝난 뒤 완전히 다 잊어버렸을 때 처음부터 다시 보기'
+      ],
+      ans: 1,
+      okMsg: '정답! 적절한 인출 노력이 들 때 기억 안정도 상승 폭이 최대가 됩니다.',
+      noMsg: '오답! 잊어버리기 직전 시점에 인출할 때 간격 효과가 극대화됩니다.'
+    },
+    {
+      q: '3. 망각 모델 R(t) = e^(-t/S)에서 인출 퀴즈에 연속 성공할수록 일어나는 변화는?',
+      opts: [
+        '기억 안정도(S)가 커져 다음 권장 복습 간격이 점점 길어진다',
+        '기억 안정도(S)가 작아져 매일 복습해야 한다',
+        '시간이 지나도 복습 간격은 항상 1일로 고정된다'
+      ],
+      ans: 0,
+      okMsg: '정답! 안정도(S)가 커지면서 1일 → 3일 → 8일 → 19일처럼 복습 간격이 효율적으로 늘어납니다.',
+      noMsg: '오답! 인출 성공은 S를 키워 다음 복습까지의 간격을 넓혀 줍니다.'
+    }
+  ];
+
+  var qIdx = 0;
+  var qStab = 3.0;
+  var qAnswered = [null, null, null];
+
+  function renderQuiz() {
+    var titleEl = document.getElementById('q-title');
+    var optsEl = document.getElementById('q-opts');
+    var resEl = document.getElementById('q-res');
+    var badgeEl = document.getElementById('q-step-badge');
+    var stabEl = document.getElementById('q-stab-info');
+    if (!titleEl || !optsEl) return;
+
+    var item = QUIZ_ITEMS[qIdx];
+    badgeEl.textContent = '인출 퀴즈 ' + (qIdx + 1) + ' / ' + QUIZ_ITEMS.length;
+    var nextDay = Math.max(1, Math.round(qStab * 0.223 * 10) / 10); // -S*ln(0.8)
+    stabEl.textContent = '현재 기억 안정도 S = ' + qStab.toFixed(1) + '일 (다음 권장 복습: ' + nextDay + '일 후)';
+    titleEl.textContent = item.q;
+    optsEl.innerHTML = '';
+
+    item.opts.forEach(function (txt, i) {
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'quiz-opt';
+      btn.textContent = txt;
+      if (qAnswered[qIdx] !== null) {
+        if (i === item.ans) btn.classList.add('correct');
+        else if (i === qAnswered[qIdx]) btn.classList.add('wrong');
+      }
+      btn.addEventListener('click', function () {
+        if (qAnswered[qIdx] === null) {
+          qAnswered[qIdx] = i;
+          if (i === item.ans) qStab = Math.min(40, qStab * 2.1);
+          else qStab = Math.max(1.5, qStab * 0.7);
+        } else {
+          qAnswered[qIdx] = i;
+        }
+        renderQuiz();
+      });
+      optsEl.appendChild(btn);
+    });
+
+    if (qAnswered[qIdx] === null) {
+      resEl.style.color = '#637388';
+      resEl.textContent = '보기를 선택하면 기억 안정도(S)와 다음 복습 예정일이 즉시 갱신됩니다.';
+    } else if (qAnswered[qIdx] === item.ans) {
+      resEl.style.color = '#0c645c';
+      resEl.textContent = item.okMsg;
+    } else {
+      resEl.style.color = '#9f1c1c';
+      resEl.textContent = item.noMsg;
+    }
+  }
+
+  var qPrev = document.getElementById('q-prev');
+  var qNext = document.getElementById('q-next');
+  var qReset = document.getElementById('q-reset');
+  if (qPrev) qPrev.addEventListener('click', function () { qIdx = (qIdx - 1 + QUIZ_ITEMS.length) % QUIZ_ITEMS.length; renderQuiz(); });
+  if (qNext) qNext.addEventListener('click', function () { qIdx = (qIdx + 1) % QUIZ_ITEMS.length; renderQuiz(); });
+  if (qReset) qReset.addEventListener('click', function () { qIdx = 0; qStab = 3.0; qAnswered = [null, null, null]; renderQuiz(); });
+  renderQuiz();
+
+  var initHash = (window.location.hash || '').replace('#', '');
+  activateSection(initHash || 'emails', false, false);
+
+  /* ---------- checklist persisted in localStorage ---------- */
+  var STORAGE_KEY = 'vn-science-proposal-kit-checklist-v2';
+  var checks = Array.prototype.slice.call(document.querySelectorAll('input[type="checkbox"][data-check-id]'));
+  var saved = {};
+  try {
+    var raw = window.localStorage.getItem(STORAGE_KEY);
+    if (raw) saved = JSON.parse(raw) || {};
+  } catch (err) { saved = {}; }
+
+  function saveChecks() {
+    var out = {};
+    checks.forEach(function (c) { out[c.getAttribute('data-check-id')] = !!c.checked; });
+    try { window.localStorage.setItem(STORAGE_KEY, JSON.stringify(out)); } catch (err) {}
+  }
+
+  function updateProgress() {
+    var done = 0;
+    checks.forEach(function (c) {
+      if (c.checked) done += 1;
+      var label = closestClass(c, 'check-item');
+      if (label) label.classList.toggle('done', c.checked);
+    });
+    var total = checks.length;
+    var pct = total ? Math.round((done / total) * 100) : 0;
+    var countEl = document.getElementById('checkCount');
+    var barEl = document.getElementById('checkBar');
+    if (countEl) countEl.textContent = done + ' / ' + total + ' 완료';
+    if (barEl) barEl.style.width = pct + '%';
+  }
+
+  checks.forEach(function (c) {
+    var key = c.getAttribute('data-check-id');
+    if (saved && saved[key]) c.checked = true;
+    c.addEventListener('change', function () {
+      saveChecks();
+      updateProgress();
+    });
+  });
+  updateProgress();
+
+  var resetBtn = document.getElementById('resetChecklist');
+  if (resetBtn) {
+    resetBtn.addEventListener('click', function () {
+      checks.forEach(function (c) { c.checked = false; });
+      saveChecks();
+      updateProgress();
+      showToast('체크를 초기화했어요.');
+    });
+  }
+})();
+</script>
+</body>
+</html>
