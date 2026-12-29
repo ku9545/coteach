@@ -922,7 +922,7 @@
     </div>
 
     <div class="card drafts-card">
-      <div class="tabs" role="tablist" aria-label="이메일 초안 선택">
+      <div class="tabs" id="draftTabs" role="tablist" aria-label="이메일 초안 선택">
         <button type="button" class="tab" role="tab" id="tab-1" aria-controls="draft-1" aria-selected="true" tabindex="0"><span class="tab-flag">DRAFT 1</span>교육청 국제협력부서<span class="tab-lang">국문</span></button>
         <button type="button" class="tab" role="tab" id="tab-2" aria-controls="draft-2" aria-selected="false" tabindex="-1"><span class="tab-flag">DRAFT 2</span>호치민시한국교육원<span class="tab-lang">국문</span></button>
         <button type="button" class="tab" role="tab" id="tab-3" aria-controls="draft-3" aria-selected="false" tabindex="-1"><span class="tab-flag">DRAFT 3</span>베트남 고등학교·영재고<span class="tab-lang">English</span></button>
@@ -2358,7 +2358,7 @@ LIÊN HỆ
   });
 
   /* ---------- email draft tabs ---------- */
-  var tablist = document.querySelector('[role="tablist"]');
+  var tablist = document.getElementById('draftTabs') || document.querySelector('.drafts-card [role="tablist"]');
   if (tablist) {
     var tabs = Array.prototype.slice.call(tablist.querySelectorAll('[role="tab"]'));
     var selectTab = function (index, moveFocus) {
